@@ -22,12 +22,13 @@ A transgender individual is a person who is born with a biological sex that they
 Often, the want to identify as a different gender stems from a discomfort with their current gendered role in society and sex. This means that transgender people try to transition, both socially and medically to their desired gender. However some trans people choose not to transition medically for a variety of reasons. Transitioning socially consists of changing their name, pronouns, etc. Transitioning medically consists of taking puberty blockers (depending on the person’s age), taking hormones, and having surgery. Puberty blockers are a way to stop a person’s puberty from happening, which removes the athletically altering effects of adolescence on the body, allowing somebody to transition with new hormones easier. Puberty blockers are reversible. Additional hormones are not.
 
 ### History and stereotypes of the LGBTQ+ movement
+NATHAN'S PART
 
 ### History of transphobia
 #### Trans Military ban
 President Joe Biden [repeals](https://www.cnn.com/2021/01/25/politics/lloyd-austin-transgender-military-harris-biden/index.html) the Trump-given order that banned transgender Americans joining the military. There was also unfair discharging of serving transgender Americans. 
 
 #### Anti-Trans bathroom bills
-
+The concerns brought up by people who are against transgender people using bathrooms based on the gender they identify with have been proven wrong through [research](https://www.huffpost.com/entry/opinion-transgender-bathroom-crime_n_5b96c5b0e4b0511db3e52825). For example, the worry that “opportunistic men will take advantage of any expansion of transgender bathroom access by claiming to be transgender and sneaking into women’s bathrooms to commit sex crimes.” This has actually been proven false through a study that concluded that “and what about cases where cisgender men dressed up as women to enter bathrooms or changing rooms and commit crimes? We found a grand total of 13 alleged cases in the U.S since 2004 ― approximately one per year.”
 
 #### Portrayal in media
