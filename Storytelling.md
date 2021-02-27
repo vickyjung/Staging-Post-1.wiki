@@ -31,6 +31,8 @@ The perspective changes. We are now seeing the meet through the eyes of an athle
 
 ![Cell 3](https://user-images.githubusercontent.com/79384298/109238027-c051ef80-77a0-11eb-98b6-db8676648659.jpg)
 
+Everything goes quiet. We flashback to a conversation with her coach from about a year ago. The coach is a large, stereotypically masculine man. This is a time in the athlete's life when she was first coming out as transgender. Her coach calls her over to talk. 
+
 ## Plot Point 4
 
 ![Cell 4](https://user-images.githubusercontent.com/79384298/109238026-c051ef80-77a0-11eb-9f7c-d132ec94294f.jpg)
