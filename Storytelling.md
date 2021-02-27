@@ -1,11 +1,19 @@
-# Perspective of our Project
-insert the overarching ideas of our project
+# Our Idea
+We don't fully understand the limitations of the Virtual Reality medium yet, and thus, our ideas might be unrealistic. However, we think that they are thematically very strong.
+
+## Intertwining Stories
+Our idea is to have two intertwining stories. We want to follow the events of the Connecticut High School Track and Field Championships through the perspectives of two athletes. Connecticut is a state that allows transgender students to participate in high school sports in the category of their gender identity. Hence, one perspective is going to be the perspective of young transwoman, and the other perspective is one of a young cisgender woman. The events of the track and field meet are going to be interspliced with flashbacks to previous track and field meets and important moments in the athletes' lives that shaped their current perspectives.
+
+## Using Color to Convey Perspective
+We want to distinguish between the perspectives with different color schemes. This makes it easier for the audience to understand whose perspective they are viewing the world from, and the distinction between the colors will be symbolically important. 
+
+The perspective of the trans
 # Basic Story
 ## Plot Point 1
 
 ![Cell 1](https://user-images.githubusercontent.com/79384298/109237000-c3e47700-779e-11eb-87d2-a156defc305b.png)
 
-We are introduced to the setting of a track meet, specifically the Connecticut high school state championships. Connecticut is a state that allows transgender students to participate in high school sports. We see the crowd, the crystal clear sky, and a variety of athletes walking about, prepping for their long day ahead. We hear parents and siblings call out athletes names in support; we hear coaches giving last minute pieces of advice and the starting gun of the first race of the day. The competition is teeming with energy.
+We are introduced to the setting of a track meet, specifically the Connecticut High School State Championships. We see the crowd, the crystal clear sky, and a variety of athletes walking about, prepping for their long day ahead. We hear parents and siblings call out athletes names in support; we hear coaches giving last minute pieces of advice and the starting gun of the first race of the day. The competition is teeming with energy.
 
 ## Plot Point 2
 
