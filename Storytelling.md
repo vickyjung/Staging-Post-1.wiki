@@ -9,7 +9,7 @@ We want to distinguish between the perspectives with different color schemes. Th
 
 The perspective of the transwoman will be in mostly warm, pink tones; while the perspective of the ciswoman will be in mostly cool, blue tones. This is a subversion of expectations because generally pink is considered a more feminine color, and blue, more masculine. Hence, the pink perspective of the transwoman reaffirms her identity and femininity, reassuring the audience that this is how she truly sees herself and the world. Additionally, the blue perspective of the ciswoman reflects how she doesn't have to constantly reaffirm her own femininity; in fact, in order to "earn" respect in the world of sports, she has had to shrug off part of her feminine identity to fit into the stereotypically masculine role. Therefore, the different color schemes for the two perspectives are symbolically important to the roots of the athletes' identities. 
 
-# Basic Story
+# Storyboard
 
 Here is a draft of the story. Unfortunately, color is not conveyed accurately in our storyboard.
 
