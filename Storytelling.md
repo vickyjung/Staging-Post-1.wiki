@@ -11,7 +11,7 @@ The perspective of the transwoman will be in mostly warm, pink tones; while the 
 
 # Basic Story
 
-Here is a draft of the story.
+Here is a draft of the story. Unfortunately, color is not conveyed accurately in our storyboard.
 
 ## Plot Point 1
 
