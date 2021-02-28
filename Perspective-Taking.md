@@ -1,1 +1,23 @@
-gr
+# Perspective-Taking
+
+***
+## Connecticut female born high school track athletes
+Trans female athletes are biologically male, thus they have an unfair advantage and undermine the movement of woman succeeding in sports.
+
+The fact that transgender athletes are beating them is reinforcing the stereotype that as transgender athletes, they have a bigger advantage on the playing field. This creates more stigma towards transgender athletes and leads both sides alienated from each other. 
+
+The reason why these female born athletes are raising up this issue is because they are still viewing transgender athletes by their biological sex, not the gender that they are transitioning too. It might differ for people who have gone through hormone therapy, but recognizing a person for what they are is the first step to understanding them.
+
+## Black transgender high school athletes 
+Already been marginalized for skin color, and now being undermined for gender, loss of freedom/rights, discrimination.
+
+This group within the field of athletics in general is very, very small. It is probably the smallest subgroup within the athletic community, and that is why it is all the more important to consider their voice and their opinions. There is no excuse to deny them of their freedom and their ability to play sports. 
+
+There still needs to be a definitive definition for a transgender person, as in the case of sports, if a male who declared himself transgender competed in female sports, that would be a natural disadvantage towards other competitors. With that being said, this isn’t meant to deny a transgender’s identity, but for the sake of fairness there needs to be grounds and regulations for who is able to compete in female sports. A good analogy to this would be drug testing in sports. For sport events like the Olympics you need to pass a drug test in order to be eligible for competition. This could be similarly implemented into high school sports, in a way such that trans gender athletes with the right amount of testosterone, could compete with others in the sport they wish to play.
+
+## Parents of both sides affected
+Expected that regardless of side, the parents will be in agreement with their children (trans athletes in high school need parental consent to transition, parents want their children to succeed in their sport).
+
+Parents on the female born side when seeing their child losing to a transgender athlete could develop the idea that transgender athletes have an unfair advantage. Parents want the best for their children, and in this case they wouldn’t want their child to be neglected in their sport. Without realizing the amount of work put into making the LGBTQ+ movement happen, parents and their children won’t understand the struggle that others such as transgender people have had to go through. 
+
+Parents for transgender athletes would also be worried for their children, as in this case of high school sports, they most definitely are supporting their child’s transition. Being open to their child as being a part of the LGBTQ+ community, it goes to show that they also care about their children receiving all the treatment that their gender should get. Participation in sports is a basic freedom that most people have, yet transgender athletes are being barred from competing and doing what they potentially love. For America to truly become LGBTQ+  inclusive, they need to allow transgenders to have the basic freedom that everyone else has.
