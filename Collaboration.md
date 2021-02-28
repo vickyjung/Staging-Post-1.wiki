@@ -45,8 +45,10 @@ February 22nd
 > * Alicia Shin
 > * Ryan Zhang
 
-
 ### Desired End Result
-
+> * A comprehensive informative wiki page about trans gender high school student athletes.
 
 ### Supporting Resources
+> * Google
+> * Journal Articles (JSTOR)
+> * 66131 Canvas Page
