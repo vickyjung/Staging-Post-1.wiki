@@ -1,15 +1,14 @@
 ####
 [Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
 ____________________
-### [Sports and Culture]
-(https://github.com/vickyjung/Staging-Post-1/wiki/Sports-&-Culture)
+### [Sports and Culture](https://github.com/vickyjung/Staging-Post-1/wiki/Sports-&-Culture)
 
 
 ***
-### Perspective Taking
+### [Perspective Taking](https://github.com/vickyjung/Staging-Post-1/wiki/Perspective-Taking)
 
 ***
-### Storytelling
+### [Storytelling](https://github.com/vickyjung/Staging-Post-1/wiki/Storytelling)
 ####
 [Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
 #### Elevator Pitch
