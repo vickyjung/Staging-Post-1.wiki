@@ -8,6 +8,12 @@ The fact that transgender athletes are beating them is reinforcing the stereotyp
 
 The reason why these female born athletes are raising up this issue is because they are still viewing transgender athletes by their biological sex, not the gender that they are transitioning too. It might differ for people who have gone through hormone therapy, but recognizing a person for what they are is the first step to understanding them.
 
+![](https://images.squarespace-cdn.com/content/v1/5638fde4e4b0e35b5f4645da/1581717035795-TO5ZZI8K61HF0S06OOL4/ke17ZwdGBToddI8pDm48kC7B9LurU8s80C4scVpMOX5Zw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZUJFbgE-7XRK3dMEBRBhUpznqjnU_JCkJ9u_rm6LL2xU0AXVhbb8UWEn1Ufj58cIHMCHrQv3WTaaCeDQXe4zz80/Screen%2BShot%2B2020-02-14%2Bat%2B4.47.50%2BPM.jpg?format=1500w)
+##### Testosterone's Effects: The effects of this hormone on a biologically-born male is what gives men the 'advantage' as benefits include increased muscle mass and other characteristics that help with sports performance.
+
+![](https://www.anoptimalyou.com/wp-content/uploads/2019/09/estrogen.svg)
+##### Estrogen's Effects: The effects of this hormone on a biologically-born women doesn't directly affect sports performance in any way. The lack of characteristics developed that could be used for sports performance is what is said to put women at a 'disadvantage' in sports compared to men.
+
 ## Black transgender high school athletes 
 Black transgender athletes are already been marginalized for skin color, and now being undermined for gender, loss of freedom/rights, discrimination, all within high school.
 
@@ -24,4 +30,6 @@ Parents for transgender athletes would also be worried for their children, as in
 
 #### References
 > * https://www.cnn.com/2020/02/14/us/transgender-athletes-connecticut-lawsuit/index.html
+> * https://www.nickkoumalatsos.com/the-guide/2020/1/16/if-you-have-these-symptoms-you-might-be-suffering-from-low-testosterone
+> * https://www.anoptimalyou.com/estrogen-hormone-balancing/
 > * https://www.aclu.org/press-releases/aclu-responds-lawsuit-attacking-transgender-student-athletes
