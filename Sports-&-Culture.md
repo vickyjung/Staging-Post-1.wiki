@@ -9,7 +9,13 @@ However, now, there are stereotypes about people of color, specifically black pe
 ## Background on perceived weakness in femininity
 There are biological differences between males and females. In general, men have greater muscle mass, are taller, are faster, and are stronger. Part of this is due to the opportunities that boys have from a young age to participate in sports, while their female counterparts are often pushed into sports that emphasize grace, flexibility and balance. However, there are biological differences, which are exemplified during puberty. After puberty, males generally have a biological “leg up” on their athletic female competition.
 
+![](https://doctorlib.info/anatomy/classic-human-anatomy-motion/classic-human-anatomy-motion.files/image290.jpg)
+###### Leg muscles: Men's legs are 80% muscle, while women's legs are only 60%. This difference is one of the bigger scientific reasons why men are stronger in sports.
+
 These biological differences contribute to the stereotype that girls are weak, fragile, and unable to protect themselves. In the context of sports, this means that girls are often gate kept from participating in certain sports. 
+
+![](https://ic.pics.livejournal.com/sageofmudora/31841644/2023/2023_320.png)
+###### Males vs. Females Skeleton Diagram: This shows the anatomical difference between the two genders that have a factor in sports performance.
 
 ## Background on trans awareness
 ### What is a transgender person?
@@ -54,6 +60,10 @@ Another problem with these stereotypes is that they distract from the real conve
 
 #### References
 > * https://theconversation.com/dangerous-stereotypes-stalk-black-college-athletes-101655
+> * https://doctorlib.info/anatomy/classic-human-anatomy-motion/8.html
+> * https://sageofmudora.livejournal.com/2520.html
+> * https://transstudent.org/gender/
+> * https://www.apa.org/pi/lgbt/resources/history
 > * https://uwalamance.org/nsm_updates/eleven-stereotypes-people-should-stop-believing-about-the-lgbtq-community/
 > * https://www.cnn.com/2021/01/25/politics/lloyd-austin-transgender-military-harris-biden/index.html
 > * https://www.huffpost.com/entry/opinion-transgender-bathroom-crime_n_5b96c5b0e4b0511db3e52825
