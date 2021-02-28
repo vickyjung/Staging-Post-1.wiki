@@ -1,5 +1,4 @@
-####
-[Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
+#### [Introduction](https://github.com/vickyjung/Staging-Post-1/wiki)
 ____________________
 ### [Sports and Culture](https://github.com/vickyjung/Staging-Post-1/wiki/Sports-&-Culture)
 
@@ -9,8 +8,7 @@ ____________________
 
 ***
 ### [Storytelling](https://github.com/vickyjung/Staging-Post-1/wiki/Storytelling)
-####
-[Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
+#### Ideation
 #### Elevator Pitch
 #### Design Process
 #### Pre-visualisations and Prototypes
