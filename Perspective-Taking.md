@@ -21,3 +21,7 @@ It is expected that regardless of side, the parents will be in agreement with th
 Parents on the female born side when seeing their child losing to a transgender athlete could develop the idea that transgender athletes have an unfair advantage. Parents want the best for their children, and in this case they wouldn’t want their child to be neglected in their sport. Without realizing the amount of work put into making the LGBTQ+ movement happen, parents and their children won’t understand the struggle that others such as transgender people have had to go through. 
 
 Parents for transgender athletes would also be worried for their children, as in this case of high school sports, they most definitely are supporting their child’s transition. Being open to their child as being a part of the LGBTQ+ community, it goes to show that they also care about their children receiving all the treatment that their gender should get. Participation in sports is a basic freedom that most people have, yet transgender athletes are being barred from competing and doing what they potentially love. For America to truly become LGBTQ+  inclusive, they need to allow transgenders to have the basic freedom that everyone else has.
+
+#### References
+> * https://www.cnn.com/2020/02/14/us/transgender-athletes-connecticut-lawsuit/index.html
+> * https://www.aclu.org/press-releases/aclu-responds-lawsuit-attacking-transgender-student-athletes
