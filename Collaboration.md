@@ -16,6 +16,7 @@ February 13th
 
 February 15th
 > * continued discussing the questions at hand
+> * at this point, group members were more comfortable with one another. Opened dialogue about personal opinions of the topic. 
 > * focused on how to execute the 'Storytelling' aspect of the project
 
 February 21st
