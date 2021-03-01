@@ -50,3 +50,6 @@ The flashback also shows the medal ceremony from her perspective. She watches th
 ![Cell 6](https://user-images.githubusercontent.com/79384298/109238028-c0ea8600-77a0-11eb-8f06-fa694d3ac7c7.jpg)
 
 The final scene is going to be all of the athletes lining up for the championship 100 meter dash, the most exciting event of the day. The race is going to switch back and forth between the perspectives of the two main characters. We hear the starting gun go off and experience the excitement of the race first hand, except everything begins to slow down. The cheering of the crowd slows, the athletes' breaths slow down; we hear the thuds of their heartbeats. The finish line is just ahead. All of the athletes are neck and neck. Just before we reach the finish line, the scene ends.
+
+# Elevator Pitch
+
