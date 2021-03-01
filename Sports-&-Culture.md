@@ -59,14 +59,27 @@ All of these factors tie together to shape the general public’s perception of 
 Another problem with these stereotypes is that they distract from the real conversation about sex based participation in high school sports. In cases where a transgender person is unable to start on hormone therapy early enough, they could have a significant biological advantage compared to the rest of the competitive field. However, there are problems with not allowing that person to participate in high school sports at all. Unfortunately, nuanced issues like these are rarely talked about because harmful stereotypes make people reluctant to accept any transgender participation in high school sports.
 
 #### References
-> * https://theconversation.com/dangerous-stereotypes-stalk-black-college-athletes-101655
-> * https://doctorlib.info/anatomy/classic-human-anatomy-motion/8.html
-> * https://sageofmudora.livejournal.com/2520.html
-> * https://transstudent.org/gender/
-> * https://www.apa.org/pi/lgbt/resources/history
-> * https://uwalamance.org/nsm_updates/eleven-stereotypes-people-should-stop-believing-about-the-lgbtq-community/
-> * https://www.cnn.com/2021/01/25/politics/lloyd-austin-transgender-military-harris-biden/index.html
-> * https://www.huffpost.com/entry/opinion-transgender-bathroom-crime_n_5b96c5b0e4b0511db3e52825
-> * https://www.nbcnews.com/feature/nbc-out/lgbtq-rights-fight-reignited-4-years-after-n-c-s-n1250390
-> * https://www.whitehouse.gov/briefing-room/presidential-actions/2021/01/20/executive-order-preventing-and-combating-discrimination-on-basis-of-gender-identity-or-sexual-orientation/
-> * https://www.forbes.com/sites/alexreimer/2021/02/16/transgender-athlete-bans-are-making-progress-in-state-legislatures/?sh=5834cfae5139
+Avery, Dan. “LGBTQ Rights Fight Reignited 4 Years after N.C.'s 'Bathroom Bill' Controversy.” NBCNews.com, NBCUniversal News Group, 8 Dec. 2020, www.nbcnews.com/feature/nbc-out/lgbtq-rights-fight-reignited-4-years-after-n-c-s-n1250390.
+
+Barnett, Brian. “Opinion: Anti-Trans 'Bathroom Bills' Are Based On Lies. Here's The Research To Show It.” HuffPost, HuffPost, 11 Sept. 2018, www.huffpost.com/entry/opinion-transgender-bathroom-crime_n_5b96c5b0e4b0511db3e52825.
+
+Cooper , Joseph. “Dangerous Stereotypes Stalk Black College Athletes.” The Conversation, 20 Aug. 2018, theconversation.com/dangerous-stereotypes-stalk-black-college-athletes-101655.
+
+“Estrogen Hormone Balancing – Temecula, California.” An Optimal You, https://www.anoptimalyou.com/estrogen-hormone-balancing/. Accessed 28 Feb. 2021.
+
+“Executive Order on Preventing and Combating Discrimination on the Basis of Gender Identity or Sexual Orientation.” The White House, The United States Government, 21 Jan. 2021, www.whitehouse.gov/briefing-room/presidential-actions/2021/01/20/executive-order-preventing-and-combating-discrimination-on-basis-of-gender-identity-or-sexual-orientation/.
+
+“The Gender Unicorn.” Gender Unicorn, Trans Student Educational Resources, 2015, transstudent.org/gender/.
+
+Ketcham, Eleanor. “Eleven Stereotypes People Should STOP Believing About the LGBTQ Community.” ELEVEN STEREOTYPES PEOPLE SHOULD STOP BELIEVING ABOUT THE LGBTQ COMMUNITY, United Way of Alamance County, 7 May 2019, uwalamance.org/nsm_updates/eleven-stereotypes-people-should-stop-believing-about-the-lgbtq-community/.
+
+Male and Female: Different but Equal, LIVEJOURNAL, 19 Nov. 2010, sageofmudora.livejournal.com/2520.html.
+
+Morris, Bonnie J. “History of Lesbian, Gay, Bisexual and Transgender Social Movements.” American Psychological Association, American Psychological Association, 2009, www.apa.org/pi/lgbt/resources/history.
+
+“MUSCLES OF THE UPPER AND LOWER LEG.” Classic Human Anatomy in Motion: The Artist's Guide to the Dynamics of Figure Drawing Chapter 7. Muscles of the Leg and Foot, Doctorlib, doctorlib.info/anatomy/classic-human-anatomy-motion/8.html.
+
+Reimer, Alex. “Transgender Athlete Bans Are Gaining Momentum In State Legislatures.” Forbes, Forbes Magazine, 16 Feb. 2021, www.forbes.com/sites/alexreimer/2021/02/16/transgender-athlete-bans-are-making-progress-in-state-legislatures/?sh=499044645139.
+
+Sullivan, Kate. “Biden Lifts Transgender Military Ban.” CNN, Cable News Network, 25 Jan. 2021, www.cnn.com/2021/01/25/politics/lloyd-austin-transgender-military-harris-biden/index.html. 
+
