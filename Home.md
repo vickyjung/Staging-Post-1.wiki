@@ -9,5 +9,6 @@
 > ### Storytelling
 > ### Collaboration
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Transgender_Pride_flag.svg/520px-Transgender_Pride_flag.svg.png)
+The transgender pride flag.
 #### References
 > * "Transgender." _Wikipedia_, Wikimedia Foundation, 25 Feb. 2021, https://en.wikipedia.org/wiki/File:Transgender_Pride_flag.svg.
