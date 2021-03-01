@@ -52,4 +52,4 @@ The flashback also shows the medal ceremony from her perspective. She watches th
 The final scene is going to be all of the athletes lining up for the championship 100 meter dash, the most exciting event of the day. The race is going to switch back and forth between the perspectives of the two main characters. We hear the starting gun go off and experience the excitement of the race first hand, except everything begins to slow down. The cheering of the crowd slows, the athletes' breaths slow down; we hear the thuds of their heartbeats. The finish line is just ahead. All of the athletes are neck and neck. Just before we reach the finish line, the scene ends.
 
 # Elevator Pitch
-
+The story is told from the perspective of a transgender female runner who is faced with conflicting opinions on her ability to compete. This story should allow the audience to understand the pressure felt on both sides of the issue as well as the weight each party holds.The story is directed particularly towards females in sports as well as the emerging transgender population, as this issue does bring awareness to the fact of biological differences and the prevention of discrimination.
