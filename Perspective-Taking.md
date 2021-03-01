@@ -31,7 +31,11 @@ Parents for transgender athletes would also be worried for their children, as in
 #### References
  
 ACLU Responds to Lawsuit Attacking Transgender Student Athletes | American Civil Liberties Union. https://www.aclu.org/press-releases/aclu-responds-lawsuit-attacking-transgender-student-athletes. Accessed 28 Feb. 2021.
+
 “Estrogen Hormone Balancing – Temecula, California.” An Optimal You, https://www.anoptimalyou.com/estrogen-hormone-balancing/. Accessed 28 Feb. 2021.
+
 “If You Have These Symptoms, You Might Be Suffering From Low Testosterone.” Nick Koumalatsos, https://www.nickkoumalatsos.com/the-guide/2020/1/16/if-you-have-these-symptoms-you-might-be-suffering-from-low-testosterone. Accessed 28 Feb. 2021.
+
 Maxouris, Christina. “3 Connecticut High School Girls Are Suing over a Policy That Allows Trans Athletes to Compete in Girls' Sports.” CNN, Cable News Network, 15 Feb. 2020, www.cnn.com/2020/02/14/us/transgender-athletes-connecticut-lawsuit/index.html.
+
 3 Connecticut High School Girls Are Suing over a Policy That Allows Trans Athletes to Compete in Girls’ Sports - CNN.
