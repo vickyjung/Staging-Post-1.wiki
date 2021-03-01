@@ -15,8 +15,9 @@ ____________________
 ***
 ### [Storytelling](https://github.com/vickyjung/Staging-Post-1/wiki/Storytelling)
 #### Ideation: Our Idea
-#### Elevator Pitch
 #### Pre-visualisations and Prototypes: Our Storyboard
+#### Elevator Pitch
+
 
 ***
 
