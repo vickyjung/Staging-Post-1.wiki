@@ -4,7 +4,14 @@ We tried to find new research to add nuance to our perspectives. In later sectio
 
 # Queer Perspectives in Athletics
 ## The Fallon Fox Case Study
-In 2013, Fallon Fox became the first openly transgender MMA fighter. She is a transgender woman who was competing in MMA as a women. An anonymous call threatened to out her to the world. She decided to take control of the story instead and talked about her gender identity to the media first. 
+In 2013, Fallon Fox became the first openly transgender MMA fighter. She is a transgender woman who was competing in MMA as a women for several years. Before the world knew that Fallon Fox's truth, she competed in MMA without anybody questioning the validity of her identity.  
+
+* Nobody questioned her womanhood. 
+* Nobody suspected her of "being a man." 
+* Nobody thought that she was overly dominant in the sport.
+* Nobody thought that she was putting other fighters in danger. 
+
+Then, an anonymous caller threatened to out her to the world. They threatened to tell the world that Fallon Fox is transgender. Instead of allowing the anonymous caller to ruin her life, Ms. Fox decided to take control of the story. She went to media outlets and outed herself to the world. 
 ## Other Research on Queer Perspectives in Sports
 
 ***
