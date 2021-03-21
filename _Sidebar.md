@@ -1,28 +1,20 @@
-# [Staging Post 1](https://github.com/vickyjung/Staging-Post-1/wiki/Introduction-to-Staging-Post-1)
+# Home Page
 
 ***
+# [Staging Post 1](https://github.com/vickyjung/Staging-Post-1/wiki/Introduction-to-Staging-Post-1)
 ### [Sports and Culture](https://github.com/vickyjung/Staging-Post-1/wiki/Sports-&-Culture)
 #### Background on difference races in the same sport
 #### Background on perceived weakness in femininity 
 #### Background on trans awareness
 #### Relate everything more specifically to sports
-
-***
 ### [Perspective Taking](https://github.com/vickyjung/Staging-Post-1/wiki/Perspective-Taking)
 #### Connecticut female born high school track athletes
 #### Black transgender highschool athletes 
 #### Parents of both sides affected
-
-***
 ### [Storytelling](https://github.com/vickyjung/Staging-Post-1/wiki/Storytelling)
 #### Ideation: Our Idea
 #### Pre-visualisations and Prototypes: Our Storyboard
 #### Elevator Pitch
-
-
-***
-
-
 ### [Collaboration](https://github.com/vickyjung/Staging-Post-1/wiki/Collaboration)
 #### Project Diary
 #### Meeting Notes
