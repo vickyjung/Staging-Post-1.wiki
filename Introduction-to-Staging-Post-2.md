@@ -4,6 +4,7 @@
 ***
 
 ## Sex based participation in high school sports.
+Welcome to Staging Post 2. In this section, we will try to add nuance to cement our team dynamics with a team charter, find new research to add nuance to our perspectives, and create new possible storyboards.
 > ### Updated Team Charter
 > ### Additional Research
 > ### Storyboards
