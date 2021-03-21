@@ -1,4 +1,4 @@
-# Home Page
+# [Home Page](https://github.com/vickyjung/Staging-Post-1/wiki)
 
 ***
 # [Staging Post 1](https://github.com/vickyjung/Staging-Post-1/wiki/Introduction-to-Staging-Post-1)
