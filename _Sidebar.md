@@ -33,7 +33,7 @@ ____________________
 
 # [Staging Post 2](https://github.com/vickyjung/Staging-Post-1/wiki/Introduction-to-Staging-Post-2)
 ### Team Charter
-### Additional Research
+### [Additional Research](https://github.com/vickyjung/Staging-Post-1/wiki/Additional-Research)
 #### Fallon Fox and Transgender Perspectives
 #### Other Perspectives
 ### Feedback Incorporation
