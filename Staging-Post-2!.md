@@ -1,1 +1,0 @@
-This marks the beginning of Staging Post 2.
