@@ -1,5 +1,6 @@
 # [Staging Post 1](https://github.com/vickyjung/Staging-Post-1/wiki/Introduction-to-Staging-Post-1)
-____________________
+
+***
 ### [Sports and Culture](https://github.com/vickyjung/Staging-Post-1/wiki/Sports-&-Culture)
 #### Background on difference races in the same sport
 #### Background on perceived weakness in femininity 
@@ -30,7 +31,6 @@ ____________________
 
 
 ***
-
 # [Staging Post 2](https://github.com/vickyjung/Staging-Post-1/wiki/Introduction-to-Staging-Post-2)
 ### Team Charter
 ### [Additional Research](https://github.com/vickyjung/Staging-Post-1/wiki/Additional-Research)
