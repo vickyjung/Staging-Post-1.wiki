@@ -29,7 +29,8 @@
 #### Fallon Fox and Transgender Perspectives
 #### Other Perspectives
 ### Feedback Incorporation
-### Storyboard A
-### Storyboard B
-### Storyboard C
+### Storyboards
+> #### Storyboard A
+> #### Storyboard B
+> #### Storyboard C
 ### Competitive Audit
