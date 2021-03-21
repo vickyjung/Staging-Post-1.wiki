@@ -13,6 +13,8 @@ In 2013, Fallon Fox became the first openly transgender MMA fighter. She is a tr
 
 Then, an anonymous caller threatened to out her to the world. They threatened to tell the world that Fallon Fox is transgender. Instead of allowing the anonymous caller to ruin her life, Ms. Fox decided to take control of the story. She went to media outlets and outed herself to the world. This sparked public discourse about the validity of her identity and her place in the world of MMA.
 
+**An Attack on Identity**
+
 The very nature of the anonymous caller insinuates that Fox was hiding something, that her gender identity is something dirty. It also insinuates that she did something wrong, that there is something wrong with her, and that the public has a right to know about her "wrongdoing." This is a reflection of the way that people view transgender people.
 
 Many people claimed to support her gender identity but just didn't agree that she had a place in the sporting world as a woman. However, many of the arguments that people used to explain why Ms. Fox shouldn't  compete tied back to to the validity of her gender identity. Hence, from the perspective of Ms. Fox, even many of her supporters weren't really supporters of hers at all. To her, an attack on her place in the sporting world is an attack on her identity. MMA is a part of her identity just like her gender, and the two parts are undoubtedly connected. 
@@ -21,10 +23,14 @@ Even then, there were people who were entirely unsupportive of her. Joe Rogan, a
 
 Moreover, Liz and Ronda are both white women. Although this could just be a coincidence on Rogan's part, it reflects underlying societal expectations that white women are both prettier and more fragile than women of color. This also targets transwomen of color, like Fallon Fox. It implies that "true womanhood" appeals to the image of white, feminine fragility.
 
+**There is no winning.**
 
+The goal of sports is to win, to feel personal accomplishment because you achieved something worth achieving: you achieved something simply for the sake of competition and self betterment. However, all of Fox’s victories are tainted by other people’s perceptions. If she wins, she faces people who claim that she didn’t deserve to win in the first place or that she won unfairly.
 
+The only way that she can prove her “true womanhood” is by showing weakness and losing fights. However, this is the opposite of her goal as an honest athlete. There was no good solution for her. She cannot win. 
 
 ## Other Research on Queer Perspectives in Sports
+We also looked into the 
 
 ***
 
