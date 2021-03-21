@@ -26,6 +26,18 @@ ____________________
 #### Project Diary
 #### Meeting Notes
 #### Group Charter
+#### Product Handover Notes
+
 
 ***
-#### Product Handover Notes
+
+Staging Post 2
+### Team Charter
+### Additional Research
+#### Fallon Fox and Transgender Perspectives
+#### Other Perspectives
+### Feedback Incorporation
+### Storyboard A
+### Storyboard B
+### Storyboard C
+### Competitive Audit
