@@ -33,4 +33,4 @@
 > #### Storyboard A
 > #### Storyboard B
 > #### Storyboard C
-### [Competitive Audit](https://github.com/vickyjung/Staging-Post-1/wiki/Competitive-Audit_
+### [Competitive Audit](https://github.com/vickyjung/Staging-Post-1/wiki/Competitive-Audit)
