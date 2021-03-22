@@ -13,7 +13,7 @@ In 2013, Fallon Fox became the first openly transgender MMA fighter. She is a tr
 
 Then, an anonymous caller threatened to out her to the world. They threatened to tell the world that Fallon Fox is transgender. Instead of allowing the anonymous caller to ruin her life, Ms. Fox decided to take control of the story. She went to media outlets and outed herself to the world. This sparked public discourse about the validity of her identity and her place in the world of MMA.
 
-**An Attack on Identity**
+### An Attack on Identity
 
 The very nature of the anonymous caller insinuates that Fox was hiding something, that her gender identity is something dirty. It also insinuates that she did something wrong, that there is something wrong with her, and that the public has a right to know about her "wrongdoing." This is a reflection of the way that people view transgender people.
 
@@ -23,7 +23,7 @@ Even then, there were people who were entirely unsupportive of her. Joe Rogan, a
 
 Moreover, Liz and Ronda are both white women. Although this could just be a coincidence on Rogan's part, it reflects underlying societal expectations that white women are both prettier and more fragile than women of color. This also targets transwomen of color, like Fallon Fox. It implies that "true womanhood" appeals to the image of white, feminine fragility.
 
-**There is no winning.**
+### There is no winning.
 
 The goal of sports is to win, to feel personal accomplishment because you achieved something worth achieving: you achieved something simply for the sake of competition and self betterment. However, all of Fox’s victories are tainted by other people’s perceptions. If she wins, she faces people who claim that she didn’t deserve to win in the first place or that she won unfairly.
 
@@ -31,7 +31,7 @@ The only way that she can prove her “true womanhood” is by showing weakness 
 
 ## Other Research on Queer Perspectives in Sports
 
-**Transmen in sports**
+### Transmen in sports
 
 We also looked into the perspectives of transmen, which are severely underrepresented in this discussion. Often, because transmen are assigned female at birth, they carry the fragile, feminine stereotypes with them throughout their lives. Therefore, in men's sports, transmen are not perceived as a threat. This is a double standard. People talk about the transgender community, but they only really villainize transwomen. This plays into stereotypes that transwomen are going to hurt fragile women, but men, who are much stronger, will be okay if a transgender predator is among them. Of course, this double standard, and resulting stereotypes are wrong, but they do still reflect the current status of transgender women in the minds of the public.
 
@@ -39,7 +39,7 @@ We looked specifically into the perspective of one transman in particular. At th
 
 The experience of competing is an integral part of a person's identity. Therefore, an attack on their ability to compete, is an attack on their identity, from their perspective. We really want to incorporate this perspective into our storyboards. **The ability to compete is integral to an athlete's identity.**
 
-**Homosexuality in sports**
+### Homosexuality in sports
 For a long time, homosexuality was villainized. Specifically, lesbians in the sports world were stigmatized. It was a common talkin point for recruiting coaches to tell prospective female athletes to not go to certain teams: lesbianism was a common practice at those schools. However, now homosexuals are not as villainized; thus, the stigma has fallen to the next "lowest" group on the social ladder, transpeople. Now transpeople are stigmatized in the same ways the homosexual people, especially lesbian athletes, were stigmatized a decade ago.
 
 Even today, **the appearance of heterosexuality in sports is required for people to be allowed to participate**.
@@ -47,3 +47,5 @@ Even today, **the appearance of heterosexuality in sports is required for people
 ***
 
 # Other Research RYAN AND ALICIA PUT YOUR STUFF HERE
+
+# References
