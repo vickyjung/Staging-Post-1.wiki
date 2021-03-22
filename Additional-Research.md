@@ -39,6 +39,11 @@ We looked specifically into the perspective of one transman in particular. At th
 
 The experience of competing is an integral part of a person's identity. Therefore, an attack on their ability to compete, is an attack on their identity, from their perspective. We really want to incorporate this perspective into our storyboards. **The ability to compete is integral to an athlete's identity.**
 
+**Homosexuality in sports**
+For a long time, homosexuality was villainized. Specifically, lesbians in the sports world were stigmatized. It was a common talkin point for recruiting coaches to tell prospective female athletes to not go to certain teams: lesbianism was a common practice at those schools. However, now homosexuals are not as villainized; thus, the stigma has fallen to the next "lowest" group on the social ladder, transpeople. Now transpeople are stigmatized in the same ways the homosexual people, especially lesbian athletes, were stigmatized a decade ago.
+
+Even today, **the appearance of heterosexuality in sports is required for people to be allowed to participate**.
+
 ***
 
 # Other Research RYAN AND ALICIA PUT YOUR STUFF HERE
