@@ -30,7 +30,14 @@ The goal of sports is to win, to feel personal accomplishment because you achiev
 The only way that she can prove her “true womanhood” is by showing weakness and losing fights. However, this is the opposite of her goal as an honest athlete. There was no good solution for her. She cannot win. 
 
 ## Other Research on Queer Perspectives in Sports
-We also looked into the 
+
+**Transmen in sports**
+
+We also looked into the perspectives of transmen, which are severely underrepresented in this discussion. Often, because transmen are assigned female at birth, they carry the fragile, feminine stereotypes with them throughout their lives. Therefore, in men's sports, transmen are not perceived as a threat. This is a double standard. People talk about the transgender community, but they only really villainize transwomen. This plays into stereotypes that transwomen are going to hurt fragile women, but men, who are much stronger, will be okay if a transgender predator is among them. Of course, this double standard, and resulting stereotypes are wrong, but they do still reflect the current status of transgender women in the minds of the public.
+
+We looked specifically into the perspective of one transman in particular. At the time he was competing, regulations on trans-athletes weren't explicit. Therefore, in order to compete at a college and elite level, he had to delay his medical transition process and compete in the women's category. This was a particularly hard situation for him. He got to live most of his life as a man, except for the part of his life that pertained to his passion. In athletics, he had to compete with women. He noted, **"There are days where I wonder if it is even worth it."** 
+
+The experience of competing is an integral part of a person's identity. Therefore, an attack on their ability to compete, is an attack on their identity, from their perspective. We really want to incorporate this perspective into our storyboards. **The ability to compete is integral to an athlete's identity.**
 
 ***
 
