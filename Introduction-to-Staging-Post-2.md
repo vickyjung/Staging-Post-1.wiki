@@ -11,7 +11,7 @@ Welcome to Staging Post 2. In this section, we will try to add nuance to cement 
 > > #### Storyboard A
 > > #### Storyboard B
 > > #### Storyboard C
-> ### Competitive Audit 
+> ### [Competitive Audit](https://github.com/vickyjung/Staging-Post-1/wiki/Competitive-Audit) 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Transgender_Pride_flag.svg/520px-Transgender_Pride_flag.svg.png)
 
 The transgender pride flag is pictured above. It is a point of pride for the transgender community.
