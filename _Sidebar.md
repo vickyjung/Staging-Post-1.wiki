@@ -29,7 +29,7 @@
 #### Fallon Fox and Transgender Perspectives
 #### Other Perspectives
 ### Feedback Incorporation
-### Storyboards
+### [Storyboards](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards)
 > #### Storyboard A
 > #### Storyboard B
 > #### Storyboard C
