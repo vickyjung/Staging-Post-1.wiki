@@ -1,6 +1,21 @@
 ## Storyboard A:
 ### In the perspective of protagonist.
 
+Scene 1: Athlete finishes practice, gathers up her stuff, and walks up to her friends. 
+> Athlete: "Hey guys good practice today."
+
+>Friends: "Yeah good work! You seem stressed, what’s up?"
+
+>Athlete: "I am going to go talk to Coach today about...you know."
+
+>Friend:  "Okay. You got this. Do you want me to wait for you?"
+
+>Athlete: "Yeah, that would be really great."
+
+![](https://lh4.googleusercontent.com/o_rqEJJ8HEuyvfeGjLrgqAhFAvmFiXkSuMuJNPmeATBPgwEXJZTwCupV_yg6UoTwRih-DG14yoBKUa_lpit8z8y5plTUtcI6biH0Z5N_SXUEoEjCO7cmpTS-s2GgPVw6bGrknQX5)
+
+
+
 
 ***
 ## Storyboard B:
