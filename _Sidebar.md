@@ -28,7 +28,7 @@
 ### [Additional Research](https://github.com/vickyjung/Staging-Post-1/wiki/Additional-Research)
 #### Fallon Fox and Transgender Perspectives
 #### Other Perspectives
-### Feedback Incorporation
+### [Feedback Incorporation](https://github.com/vickyjung/Staging-Post-1/wiki/Feedback-Incorporation)
 ### [Storyboards](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards)
 > #### Storyboard A
 > #### Storyboard B
