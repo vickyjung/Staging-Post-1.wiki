@@ -4,17 +4,98 @@
 Scene 1: Athlete finishes practice, gathers up her stuff, and walks up to her friends. 
 > Athlete: "Hey guys good practice today."
 
->Friends: "Yeah good work! You seem stressed, what’s up?"
+> Friend: "Yeah good work! You seem stressed, what’s up?"
 
->Athlete: "I am going to go talk to Coach today about...you know."
+> Athlete: "I am going to go talk to Coach today about...you know."
 
->Friend:  "Okay. You got this. Do you want me to wait for you?"
+> Friend:  "Okay. You got this. Do you want me to wait for you?"
 
->Athlete: "Yeah, that would be really great."
+> Athlete: "Yeah, that would be really great."
 
 ![](https://lh4.googleusercontent.com/o_rqEJJ8HEuyvfeGjLrgqAhFAvmFiXkSuMuJNPmeATBPgwEXJZTwCupV_yg6UoTwRih-DG14yoBKUa_lpit8z8y5plTUtcI6biH0Z5N_SXUEoEjCO7cmpTS-s2GgPVw6bGrknQX5)
 
+Scene 2: Friend walks away.
+> Friend: "You got this!!!"
 
+> Athlete: "Thank you!"
+
+![](https://lh3.googleusercontent.com/oSOdF6mqfkjwYOBZGH3FZ82x9VknO1fq4I0tdAaoeDIhu9Ri9jXwOglrsQvKBP-B15IDrq4_o14_6YwARZKWTOEYqLCdxtEVP7fJcuJS)
+
+Scene 3: Coach yelling goodbye to kids on the other side of the field.
+> Coach: "See you guys tomorrow! Make sure to really stretch out again at home. And don’t forget about the meet on Saturday."
+
+![](https://lh4.googleusercontent.com/Nxox0ZnktMUtOQ57LrKGO8ROUVS7jtE4Xk31qLOKGrCLfWrjUVf5M8Nt6sQLQbO3Le5r6Le8xYgXrm1R0Ut6_im1fGvGu_0cH7s6ivQU)
+
+Scene 4: Athlete walks up to coach.  
+> Athlete: "Hey coach, can I talk to you about something?"
+
+> Coach: "Yeah, what’s up!" 
+
+![](https://lh6.googleusercontent.com/neVN1fIpxdbqpxGkG1bhQxYR6r_J4Iiioxr3a5xXMqqHrL0VkCfGnx-ro8IujvXkVizkZ0YBvky5SR7rz0J_atIzqRANXwn4Ahh49VeA1sa71CHU9IZVCCeOEF9Kp9ASlIaopJoM)
+
+Scene 5: Athlete and coach discuss. Athlete switches between looking at feet and looking around and looking at coach (especially when it gets hard for them to talk about it (nervous jittering).) Coach begins looking friendly but becomes understanding. 
+> Athlete: "I just have something hard that I need to talk to you about."
+
+> Coach: "Yeah okay, take your time." 
+
+> Athlete: "Okay, I think this might be a bit uncomfortable to talk about, but I really need to share this with you. I am transgender."
+
+> Coach: "..."
+
+> Athlete: "..."
+
+> Coach: "What do you mean?"
+
+> Athlete: "Like, you see me as a guy, right? You look at me and think that I am a guy."
+
+> Coach: "Uh-huh."
+
+> Athlete: "Well, I look like a guy, and I sound like one. But I am not one. I identify as a woman. When I look in the mirror, I don’t want to see a guy staring back at me."
+
+> Coach: "Okay..."
+
+> Athlete: "That means that I would like to compete on the women’s team."
+ 
+> Coach: "I don’t quite understand. Why?"
+ 
+> Athlete: "I think that I fit on the women’s team more than I fit on the men’s team. I don’t feel like I belong where I am right now."
+
+> Coach: "What do you mean you don’t belong? You’re doing so well on the men’s team. You belong there!"
+
+> Athlete: "It might look like I do. But I don’t. And this isn’t a matter of my abilities for me. I am not doing this so that I can just do better at competitions. I just don’t feel comfortable on the men’s team."
+
+> Coach: "Okay. I don’t think I understand, but I want you to feel safe and happy on this team. If you want to be on the women’s team, we can talk about that more. However, I also have to make sure that everybody on the team feels comfortable. I can’t force the girls on the team to accept you."
+ 
+> Athlete: "I understand that coach. Nothing would really change in practice though. We all practice together as a group anyway, so the dynamics of practice wouldn’t change at all. My name would just be on the women’s team roster instead of the men’s roster. I wouldn’t be a nuisance to anybody."
+ 
+> Coach: "Okay, okay, I think we can make that work."
+
+> Athlete: "Really?"
+
+> Coach: "I will have to run everything by the athletic director, and I would like to talk about this with your parents. 
+Athlete- thank you."
+
+> Coach: "Thank you for telling me."
+
+> Athlete: "You’re welcome. And one more thing, can you use “she” and “her” when you talk about me from now on?"
+
+> Coach: "I can try. It might take a while for me to adjust to it."
+ 
+> Athlete: "That is okay."
+
+![](https://lh4.googleusercontent.com/386vLT-Lbr4alA2SNFyE0ZnsKn82lNWb8vqOrllEkyJZW4YlNSk9gFgKGkGvLeoBqRpI6B0z9Ih0xw-nJ9NUMu1foKtz7QsiT-XABYWD1a0-8CF0BJFd8aqx9hgoTZiB3UmMlJtV)
+![](https://lh6.googleusercontent.com/XoKjL1056MFF4nx74iqEcvMI8FWkntF2YonW-3NUoc9Kr2vxn9Js1tSNbZWHCrIXNbF4Gw4PKjvMs0SvjXE_PonN79GV0iJ6Ch7ZJIDJ65q7ABzWkmVz-jzzW59q0RNzhAjhPAhh)
+
+Scene 6: Athlete and friend discuss.
+> *walks towards waiting friend*
+
+> Friend: "So how did it go?"
+
+> Athlete: "Could have been worse, but I think it went pretty well. I got on the women’s team though so that’s a step forward."
+ 
+> Friend: "That sounds amazing. Well, we might as well start practicing more for the next meet. Race you to the parking lot!"
+
+![](https://lh5.googleusercontent.com/dRDykofSj2CKJ58heizhzHc5TEa3cRsEyajchmuchxuceB63bu64akbFP3ht6Xd7juiPiganX5ug9jjvRD1altPepEUq7Z_ATt8PCabl61rbdbUV_3P61NdpLwk0yk-lyyRsAwTl)
 
 
 ***
