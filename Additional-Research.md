@@ -49,3 +49,10 @@ Even today, **the appearance of heterosexuality in sports is required for people
 # Other Research RYAN AND ALICIA PUT YOUR STUFF HERE
 
 # References
+Dubon, Mary E., et al. “Care of the Transgender Athlete.” Current Sports Medicine Reports, vol. 17, no. 12, Dec. 2018, pp. 410–18. journals.lww.com, doi:10.1249/JSR.0000000000000545.
+Eaton-robb, Pat. “Girls Sue to Block Participation of Transgender Athletes.” AP NEWS, Associated Press, 12 Feb. 2020, apnews.com/article/8fd300537131153cc44e0cf2ade3244b. 
+Fischer, Mia, and Jennifer McClearen. “Transgender Athletes and the Queer Art of Athletic Failure.” Communication & Sport, vol. 8, no. 2, SAGE Publications Inc, Apr. 2020, pp. 147–67. SAGE Journals, doi:10.1177/2167479518823207.
+Lenskyj, Helen Jefferson. “Reflections on Communication and Sport: On Heteronormativity and Gender Identities.” Communication & Sport, SAGE PublicationsSage CA: Los Angeles, CA, Dec. 2012. Sage CA: Los Angeles, CA, journals-sagepub-com.proxy.library.cmu.edu, doi:10.1177/2167479512467327.
+Lucas-Carr, Cathryn B., and Vikki Krane. “What Is the T in LGBT? Supporting Transgender Athletes through Sport Psychology.” The Sport Psychologist, vol. 25, no. 4, Dec. 2011, pp. 532–48. DOI.org (Crossref), doi:10.1123/tsp.25.4.532.
+Press, Author: Associated. “Cisgender Female Who Sued Beats Transgender Athlete in High School Race.” fox61.Com, 16 Feb. 2020, www.fox61.com/article/news/local/transgender-athlete-loses-track-race-lawsuit-ciac-high-school-sports/520-df66c6f5-5ca9-496b-a6ba-61c828655bc6. 
+Strubinger, Lee. “South Dakota Passes Bill Restricting Transgender Girls From Sports Teams.” NPR, NPR, 9 Mar. 2021, www.npr.org/2021/03/08/975002036/south-dakota-passes-bill-restricting-transgender-girls-from-sports-teams. 
