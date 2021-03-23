@@ -3,7 +3,7 @@
 
 ![](https://github.com/vickyjung/Feedback/blob/main/Screen%20Shot%202021-03-23%20at%202.44.50%20AM.png)
 
-## Feedback: Our own survey
+## Feedback: Our Own Survey
 #### As a group, we conducted our own survey to receive insight on actual coaches, starting with those affiliated with Carnegie Mellon University. We were able to receive four responses: one athletic director and three coaches on campus. We used this information, as stated in the 4th row of the Two-Column Chart (above), to create a more realistic Storyboard A.
 
 ![](https://github.com/vickyjung/Feedback/blob/main/Screen%20Shot%202021-03-23%20at%202.54.00%20AM.png)
