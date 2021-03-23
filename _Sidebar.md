@@ -33,7 +33,7 @@
 > #### Two-Column Chart
 > #### Our Own Survey
 ### [Storyboards](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards)
-> #### Storyboard A
-> #### Storyboard B
-> #### Storyboard C
+> #### [Storyboard A](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards#storyboard-a)
+> #### [Storyboard B](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards#storyboard-b)
+> #### [Storyboard C](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards#storyboard-c)
 ### [Competitive Audit](https://github.com/vickyjung/Staging-Post-1/wiki/Competitive-Audit)
