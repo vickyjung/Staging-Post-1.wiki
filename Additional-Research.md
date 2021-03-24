@@ -4,7 +4,7 @@ We tried to find new research to add nuance to our perspectives. In later sectio
 
 # Queer Perspectives in Athletics
 ## The Fallon Fox Case Study
-In 2013, Fallon Fox became the first openly transgender MMA fighter. She is a transgender woman who was competing in MMA as a women for several years. Before the world knew that Fallon Fox's truth, she competed in MMA without anybody questioning the validity of her identity.  
+In 2013, Fallon Fox became the first openly transgender MMA fighter. She is a transgender woman who was competing in MMA as a women for several years. Before the world knew Fallon Fox's truth, she competed in MMA without anybody questioning the validity of her identity.  
 
 * Nobody questioned her womanhood. 
 * Nobody suspected her of "being a man." 
