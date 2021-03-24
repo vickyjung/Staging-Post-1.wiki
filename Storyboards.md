@@ -117,7 +117,7 @@ Scene 2: The protagonist is thankful she was able to start the hormone process o
 
 > Protagonist: Thanks for checking in, mom. My body feels right and that’s all thanks to you guys for allowing me to do this. However, I still feel a bit nervous about what is to come
 
-> Mother: [smiling] We never want you to be uncomfortable with yourself at any time. Please do what makes you happy and we will also be happy.
+> Mother: [smiling] We never want you to be uncomfortable with yourself at any time. We understand that your athletics are a part of who you are. This is what we have to do to let you live the life that you want to live. Please do what makes you happy, and we will be happy too.
 
 ![](https://github.com/vickyjung/STORYBOARD-B/blob/main/B.2.jpg)
 
