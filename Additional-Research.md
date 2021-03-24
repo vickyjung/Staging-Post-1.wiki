@@ -65,6 +65,16 @@ The governor of South Dakota plans to sign a bill that bans transgender women pa
 ## **Connecticut Lawsuit**
 The families of Chelsea Mitchell and two other biologically female high school runners filed a lawsuit arguing that competing with transgender female athletes is unfair due to losses of potential track titles and scholarship opportunities. “Our dream is not to come in second or third place, but to win fair and square,” Mitchell said. “All we’re asking for is a fair chance.” "I clapped because, for me, I'm not a hater," Terry Miller said. "When you take a win, you take the win. And even if you don't respect me, I'll respect you." Mitchell said the race was exciting. "It's definitely big because I've never beaten her before," Mitchell said. “Forcing girls to be spectators in their own sports is completely at odds with Title IX, a federal law designed to create equal opportunities for women in education and athletics,” attorney Christiana Holcomb said. 
 
+## **Kansas Senate Bill**
+This bill forbids transgender females from participating in women’s sport, but transgender men are still allowed to compete for men’s teams. 
+Bill is made on the basis of fairness in women’s sport and that the physical differences between men and women in muscle mass and testosterone production results in men being more athletic. Thus, sports teams must be segregated based on biological sex. Bill was recently passed in response to Biden's policies on transgenders 
+
+## **Male dominance in sport**
+“Males enjoy physical performance advantages over females within competitive sport. The sex-based segregation into male and female sporting categories does not account for transgender persons who experience incongruence between their biological sex and their experienced gender identity. Accordingly, the International Olympic Committee (IOC) determined criteria by which a transgender woman may be eligible to compete in the female category, requiring total serum testosterone levels to be suppressed below 10 nmol/L for at least 12 months prior to and during competition" (Hilton). After puberty there is a performance gap between male and females by about 10-50% depending on the sport. The article concluded that the muscular advantage of transgender woman is only minimally reduced when testosterone is suppressed. Strength, lean body mass, size reductions are trivially affected by testosterone suppression. Sport performance is largely influenced by physiological, muscle force, power-producing capacity, cardiorespiratory factors, and metabolism. These factors differ between male and female significantly which gives males a large advantage over females. Thus, To ensure women and men both enjoy the sport it must be fair, safe, and inclusive (Ex: age and weight classes).
+
+
+
+
 
 
 # References
@@ -79,6 +89,8 @@ Eaton-robb, Pat. “Girls Sue to Block Participation of Transgender Athletes.”
 Emanuel Jr., Bob. "Transgender MMA fight Fallon Fox aims for acceptance." News Day, SCRIPPS HOWARD NEWS SERVICE, May 31st, 2013. https://www.newsday.com/sports/mixed-martial-arts/fallon-fox-transgender-mma-fighter-aims-for-acceptance-1.5377123.
 
 Fischer, Mia, and Jennifer McClearen. “Transgender Athletes and the Queer Art of Athletic Failure.” Communication & Sport, vol. 8, no. 2, SAGE Publications Inc, Apr. 2020, pp. 147–67. SAGE Journals, doi:10.1177/2167479518823207.
+
+Hilton, E.N., Lundberg, T.R. Transgender Women in the Female Category of Sport: Perspectives on Testosterone Suppression and Performance Advantage. Sports Med 51, 199–214 (2021). https://doi.org/10.1007/s40279-020-01389-3
 
 Lenskyj, Helen Jefferson. “Reflections on Communication and Sport: On Heteronormativity and Gender Identities.” Communication & Sport, SAGE PublicationsSage CA: Los Angeles, CA, Dec. 2012. Sage CA: Los Angeles, CA, journals-sagepub-com.proxy.library.cmu.edu, doi:10.1177/2167479512467327.
 
