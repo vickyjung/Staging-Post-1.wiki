@@ -179,6 +179,8 @@ Reaction: staff is apologetic
 
 > *Protagonist frustrated walks away*
 
+
+
 Scene 2: After she meets a friend and is happier again
 > Friend: Hey [protagonist], How’s it going?
 
