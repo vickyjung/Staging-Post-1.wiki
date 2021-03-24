@@ -94,7 +94,7 @@ Scene 6: Athlete and friend discuss.
 
 > Athlete: "Not the best, but I got on the women’s team though so that’s a step forward."
  
-> Friend: "Well, we might as well start practicing more for the next meet. Race you to the parking lot!"
+> Friend: "Well, baby steps are still steps. Either way, we might as well start practicing more for the next meet. Race you to the parking lot!"
 
 ![](https://lh5.googleusercontent.com/dRDykofSj2CKJ58heizhzHc5TEa3cRsEyajchmuchxuceB63bu64akbFP3ht6Xd7juiPiganX5ug9jjvRD1altPepEUq7Z_ATt8PCabl61rbdbUV_3P61NdpLwk0yk-lyyRsAwTl)
 
