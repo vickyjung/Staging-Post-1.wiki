@@ -184,7 +184,7 @@ Reaction: staff is apologetic
 Scene 2: After she meets a friend and is happier again
 > Friend: Hey [protagonist], How’s it going?
 
-> Protagonist: not good. I was hyping myself up before this meet but my mood has plummeted because I was misgendered by the staff just now.
+> Protagonist: Not good. I was hyping myself up before this meet but my mood has plummeted because I was misgendered by the staff just now.
 
 > Friend: Ah that’s horrible! Did they apologize at least?
 
@@ -208,9 +208,9 @@ Scene 3: While waiting for her turn, the protagonist is on her phone.
 ![](https://lh3.googleusercontent.com/99FLeA2IN_c6bXyBPAG6fJ3mqCBtwtqR8A9zH-vRwky2NfvtGTWjr56B-UDC_MOGg6F1LcLkpfJ3OFM8OViiw-aLQYOx7qD1JVnZnqIO4bGlwrVkLiEN4_Nin2n5VTwFvbE3PDU)
 
 Scene 3.1: Inner dialogue: going over negative comments
-> Random user: “why are they letting [Protagonist] compete? She’s not actually a girl so why is she still allowed to run? Smh”
+> Random user: “why are they letting [Protagonist] compete? She’s not actually a girl so why is she still allowed to run? *shakes head*”
 
-> Random user: “I stand by and validate Hannah’s gender identity, but I don’t know if she should race with those pretty girls. I mean look at those beautiful girls, they are so strong, but Hannah is a different breed.”
+> Random user: “I stand by and validate Hannah’s gender identity, but I don’t know if she should race with those pretty girls. I mean look at those beautiful girls, they are so strong, but Hannah is...just different.”
 
 ![](https://lh3.googleusercontent.com/a0Mq03vYhdTHPLOVQrW51kimZ6XXbtsYFGDTzIL2V80RwYyJwuy4sDADsXZZ1wC4xNNVVU9IUGr1jki7fCCnkwFh9hTXFBUchWQMp7M)
 
