@@ -73,7 +73,8 @@ Scene 5: Athlete and coach discuss. Athlete switches between looking at feet and
 > Athlete: "Really?"
 
 > Coach: "I will have to run everything by the athletic director, and I would like to talk about this with your parents. 
-Athlete- thank you."
+
+> Athlete- thank you."
 
 > Coach: "Thank you for telling me."
 
