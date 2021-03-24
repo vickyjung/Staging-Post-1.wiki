@@ -84,7 +84,7 @@ Scene 5: Athlete and coach discuss. Athlete switches between looking at feet and
  
 > Athlete: "That is okay."
 
-![](https://lh4.googleusercontent.com/386vLT-Lbr4alA2SNFyE0ZnsKn82lNWb8vqOrllEkyJZW4YlNSk9gFgKGkGvLeoBqRpI6B0z9Ih0xw-nJ9NUMu1foKtz7QsiT-XABYWD1a0-8CF0BJFd8aqx9hgoTZiB3UmMlJtV)
+![](https://lh6.googleusercontent.com/neVN1fIpxdbqpxGkG1bhQxYR6r_J4Iiioxr3a5xXMqqHrL0VkCfGnx-ro8IujvXkVizkZ0YBvky5SR7rz0J_atIzqRANXwn4Ahh49VeA1sa71CHU9IZVCCeOEF9Kp9ASlIaopJoM)
 ![](https://lh6.googleusercontent.com/XoKjL1056MFF4nx74iqEcvMI8FWkntF2YonW-3NUoc9Kr2vxn9Js1tSNbZWHCrIXNbF4Gw4PKjvMs0SvjXE_PonN79GV0iJ6Ch7ZJIDJ65q7ABzWkmVz-jzzW59q0RNzhAjhPAhh)
 
 Scene 6: Athlete and friend discuss.
