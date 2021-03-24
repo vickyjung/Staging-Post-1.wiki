@@ -24,10 +24,10 @@ Many people claimed to support her gender identity but just didn't agree that sh
 
 Even then, there were people who were entirely unsupportive of her. Joe Rogan, a popular commentator, repeatedly invalidated Ms. Fox's identity. Rogan talked about his respect for other women fighters such as Ronda Rousey and Liz Carmouche. He deemed these women as “pretty girl[s],” “beautiful girl[s] who happen to be strong.” This classification of “pretty girls” implies that Fox isn’t a woman because she isn’t pretty. This is a common perspective about trans women and definitely affects their self confidence. It also reinforces the stereotype that women need to be pretty. **Again, in Rogan, and the public's eyes, Rousey is a “beautiful girl who happens to be strong,” not a strong woman who happens to be beautiful.** That dichotomy harms all women, putting them into boxes of stereotypes, and it also specifically targets transgender women who don't appeal to the image of fragile femininity.
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.espn.com%2Fmma%2Ffighter%2F_%2Fid%2F2554674%2Fliz-carmouche&psig=AOvVaw0uCKf-oeHM7thdo1NbxarP&ust=1616635290577000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLi2wfrhx-8CFQAAAAAdAAAAABAD)
+![](https://github.com/vickyjung/storyboard-c/blob/main/Screen%20Shot%202021-03-23%20at%209.32.43%20PM.png)
 ###### Liz Carmouche, an American MMA fighter in the Women's Flyweight section (picture url: https://www.espn.com/mma/fighter/_/id/2554674/liz-carmouche)
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.espn.com%2Fmma%2Ffighter%2F_%2Fid%2F2563796%2Fronda-rousey&psig=AOvVaw1-fnfcU-zg3mniVCYNVWeZ&ust=1616635401937000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjy1rfix-8CFQAAAAAdAAAAABAD)
+![](https://github.com/vickyjung/storyboard-c/blob/main/Screen%20Shot%202021-03-23%20at%209.33.05%20PM.png)
 ###### Ronda Rousey, a former American MMA fighter in the Women's Bantamweight section (picture url: https://www.espn.com/mma/fighter/_/id/2563796/ronda-rousey)
 
 Moreover, Liz and Ronda are both white women. Although this could just be a coincidence on Rogan's part, it reflects underlying societal expectations that white women are both prettier and more fragile than women of color. This also targets transwomen of color, like Fallon Fox. It implies that "true womanhood" appeals to the image of white, feminine fragility.
