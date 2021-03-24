@@ -86,4 +86,6 @@ Lucas-Carr, Cathryn B., and Vikki Krane. “What Is the T in LGBT? Supporting Tr
 
 Press, Author: Associated. “Cisgender Female Who Sued Beats Transgender Athlete in High School Race.” fox61.Com, 16 Feb. 2020, www.fox61.com/article/news/local/transgender-athlete-loses-track-race-lawsuit-ciac-high-school-sports/520-df66c6f5-5ca9-496b-a6ba-61c828655bc6. 
 
+Ronaldo de la Fuente. Fallon Fox. https://cdn.newsday.com/polopoly_fs/1.5372856.1370005819!/httpImage/image.jpg_gen/derivatives/landscape_768/image.jpg. Accessed 23 Mar. 2021.
+
 Strubinger, Lee. “South Dakota Passes Bill Restricting Transgender Girls From Sports Teams.” NPR, NPR, 9 Mar. 2021, www.npr.org/2021/03/08/975002036/south-dakota-passes-bill-restricting-transgender-girls-from-sports-teams. 
