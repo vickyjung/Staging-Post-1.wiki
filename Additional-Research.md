@@ -11,6 +11,9 @@ In 2013, Fallon Fox became the first openly transgender MMA fighter. She is a tr
 * Nobody thought that she was overly dominant in the sport.
 * Nobody thought that she was putting other fighters in danger. 
 
+![](https://cdn.newsday.com/polopoly_fs/1.5372856.1370005819!/httpImage/image.jpg_gen/derivatives/landscape_768/image.jpg)
+##### Transgender MMA Fighter Fallon Fox (picture url: https://www.newsday.com/sports/mixed-martial-arts/fallon-fox-transgender-mma-fighter-aims-for-acceptance-1.5377123)
+
 Then, an anonymous caller threatened to out her to the world. They threatened to tell the world that Fallon Fox is transgender. Instead of allowing the anonymous caller to ruin her life, Ms. Fox decided to take control of the story. She went to media outlets and outed herself to the world. This sparked public discourse about the validity of her identity and her place in the world of MMA.
 
 ### An Attack on Identity
@@ -62,6 +65,8 @@ The families of Chelsea Mitchell and two other biologically female high school r
 Dubon, Mary E., et al. “Care of the Transgender Athlete.” Current Sports Medicine Reports, vol. 17, no. 12, Dec. 2018, pp. 410–18. journals.lww.com, doi:10.1249/JSR.0000000000000545.
 
 Eaton-robb, Pat. “Girls Sue to Block Participation of Transgender Athletes.” AP NEWS, Associated Press, 12 Feb. 2020, apnews.com/article/8fd300537131153cc44e0cf2ade3244b. 
+
+Emanuel Jr., Bob. "Transgender MMA fight Fallon Fox aims for acceptance." News Day, SCRIPPS HOWARD NEWS SERVICE, May 31st, 2013. https://www.newsday.com/sports/mixed-martial-arts/fallon-fox-transgender-mma-fighter-aims-for-acceptance-1.5377123.
 
 Fischer, Mia, and Jennifer McClearen. “Transgender Athletes and the Queer Art of Athletic Failure.” Communication & Sport, vol. 8, no. 2, SAGE Publications Inc, Apr. 2020, pp. 147–67. SAGE Journals, doi:10.1177/2167479518823207.
 
