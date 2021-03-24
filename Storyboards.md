@@ -162,6 +162,7 @@ Scene 7: The family is in the car, happily going back home and looking forward t
 ***
 ## Storyboard C:
 ### In the perspective of the protagonist.
+The first two storyboards were linear. This one is not. This storyboard allows the audience to choose which parts of the track meet they interact with. The first two scenes are linear, meaning the audience has to go through these two scenes. However, scenes 3-6 are nonlinear. The audience chooses one of these storylines to interact with based on where they walk to in the virtual track meet. This increases the replayability of the experience. No matter what storyline the audience chooses, they end up at scene 7 and finish the story at scene 8. This experience is supposed to be more of an exploration, not a choose your own adventure.
 
 Scene 1: Protagonist gets misgendered at the check-in which hurts the protaganist.
 Reaction: staff is apologetic 
