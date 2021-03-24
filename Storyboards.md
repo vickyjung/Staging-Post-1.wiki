@@ -162,3 +162,95 @@ Scene 7: The family is in the car, happily going back home and looking forward t
 ***
 ## Storyboard C:
 ### In the perspective of the protagonist.
+
+Scene 1: Protagonist gets misgendered at the check-in which knicks the protagonist not in the best way
+Reaction: staff is apologetic 
+> Receptionist: Could I get your name and highschool?
+
+> *Protagonist provides identification*
+
+> Receptionist: *surprised* Hm I could’ve sworn that you were a male competitor from your build.
+
+> *Protagonist visibly confused and uncomfortable*
+
+> Protagonist: Excuse me? I found that incredibly rude and unprofessional. Could you please not misgender me?
+
+> Receptionist: Oh I never meant to offend you, I just was surprised at how different you looked
+
+> *Protagonist frustrated walks away*
+
+Scene 2: After she meets a friend and is happier again
+> Friend: Hey [protagonist], How’s it going?
+
+> Protagonist: not good. I was hyping myself up before this meet but my mood has plummeted because I was misgendered by the staff just now.
+
+> Friend: Ah that’s horrible! Did they apologize at least?
+
+> Protagonist: Not really, their opinion never changed about me and it was clear that just said all that to save face.
+
+> Friend: Well not everyone is going to understand what you have gone through, so I wouldn’t think about it too much. Just know you got people like me and your parents who will scream louder than any hater coming your way!
+
+> *Friend and protagonist smile at each other while walking away*
+
+Scene 3: While waiting for her turn, the protagonist is on her phone.
+> *Protagonist is scrolling through phone, clearly nervous before her event*
+
+> *Sees comment referring to her competing as a transgender*
+
+> Protagonist: I really didn’t need this now. As much as this happens, it always hurts the same.
+
+> PA announcer: “The women’s 100m will begin in 30 minutes”
+
+Scene 3.1: Inner dialogue: going over negative comments
+> Random user: “why are they letting [Protagonist] compete? She’s not actually a girl so why is she still allowed to run? Smh”
+
+> Random user: “I stand by and validate Hannah’s gender identity, but I don’t know if she should race with those pretty girls. I mean look at those beautiful girls, they are so strong, but Hannah is a different breed.”
+
+Scene 3.2: Inner dialogue: going over positive comments
+> Random user: “Good luck in your races [protagonist], I know how much today means to you!”
+
+> Random user: “I can’t wait for Hannah to prove everyone wrong. She takes all this hate, but it doesn’t stop her. She really is a different breed.”
+
+Scene 4: Protagonist travels from the stands to the track, getting in line, prepping for her upcoming race. She’s happy and is trying to block out the stares. *inner monologue*
+> Protagonist: Alright, everything is the same. Only thing that has changed are my circumstances. Training, my work ethic, everything is still the same. I’ll try my best and I am excited to be back on the field!
+
+> *protagonist hears whispers from the stands and notices lots of stares*
+
+> Protagonist: Calm down. They do not exist. All that matters is I put in all I can and do my best to be my best.
+
+> Friend: “GO [Protagonist]! We are all in for you!”
+
+> *protagonist smiles, getting ready for the race*
+
+Scene 5: Inner dialogue and thoughts: It’s getting difficult to block out the others when the stares end up being jeering comments from other athletes.
+> Athlete1: I can’t believe I’m racing a dude like how is that even fair.
+
+> Athlete2: It’s whatever, let’s just try our best
+
+> *Athlete1 approaches protagonist*
+
+> Athlete1: Hey Good Luck out there, dude. 
+
+> *protagonist smiles politely, but looks visually uncomfortable*
+
+*inner monologue*
+
+> Protagonist: I know people don’t want me here, athlete or audience. But that doesn’t matter. I just need to focus on myself and this race. This race isn’t about beating the people around me; its about conquering my fears and embracing my identity and who I am.
+*After getting slightly off track, the Protagonist is reinvigorated and calms down, getting back to prepping for the race*
+
+Scene 6: continued inner dialogue/thoughts: continued jeering comments from the adults in the audience stands
+> Parent in audience: Who let a guy run against girls? Who allowed this to happen?
+
+> Parent 2: I don’t want my daughter competing against a boy, she trained too hard for this.
+
+> *general murmur from the crowd, sounds negative*
+
+Scene 7: juxtaposition: once it is getting closer to protagonist’s time to compete, she hears her parents and supportive small group of friends in the audience
+> Mom: [Protagonist], do your best! I love you! 
+
+> Group of friends: We know you can do it, don’t listen to what everyone else is saying. Just go out there and run this race for you.
+
+> Protagonist: Thanks guys, I wouldn’t be able to do this without you!
+
+Scene 8: Gun goes off: The protagonist’s contrasting thoughts from the divided audience goes blank as the race starts.
+> Inner monologue just before the gun goes off: There is no winning for me. I don’t know what to do. If I “win” the race, I am called a man, a danger to the other women. People don’t think I actually won. So I have to lose. But what is the point of racing if I have to lose? Is this even worth it for me anymore. I just can’t win.
