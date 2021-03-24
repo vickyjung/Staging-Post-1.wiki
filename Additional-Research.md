@@ -46,7 +46,7 @@ Even today, **the appearance of heterosexuality in sports is required for people
 
 ***
 
-# Other Research RYAN AND ALICIA PUT YOUR STUFF HERE
+# Other Research
 
 ## South Dakota Bill
 
