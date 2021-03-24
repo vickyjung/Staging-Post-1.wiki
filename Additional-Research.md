@@ -12,7 +12,7 @@ In 2013, Fallon Fox became the first openly transgender MMA fighter. She is a tr
 * Nobody thought that she was putting other fighters in danger. 
 
 ![](https://cdn.newsday.com/polopoly_fs/1.5372856.1370005819!/httpImage/image.jpg_gen/derivatives/landscape_768/image.jpg)
-##### Transgender MMA Fighter Fallon Fox (picture url: https://www.newsday.com/sports/mixed-martial-arts/fallon-fox-transgender-mma-fighter-aims-for-acceptance-1.5377123)
+###### Transgender MMA Fighter Fallon Fox (picture url: https://www.newsday.com/sports/mixed-martial-arts/fallon-fox-transgender-mma-fighter-aims-for-acceptance-1.5377123)
 
 Then, an anonymous caller threatened to out her to the world. They threatened to tell the world that Fallon Fox is transgender. Instead of allowing the anonymous caller to ruin her life, Ms. Fox decided to take control of the story. She went to media outlets and outed herself to the world. This sparked public discourse about the validity of her identity and her place in the world of MMA.
 
