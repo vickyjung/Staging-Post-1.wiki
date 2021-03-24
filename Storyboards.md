@@ -113,9 +113,9 @@ Scene 1: Mother is worried about the protagonist's emotional health as the famil
 ![](https://github.com/vickyjung/STORYBOARD-B/blob/main/B.1.jpg)
 
 Scene 2: The protagonist is thankful she was able to start the hormone process over a year ago. Thus, by the time that she will compete in high school track, her physical body will be recovered, and she will be ready to compete as a female. The mother shows a smile in response, but is still worried for her beloved child.
-> Mother: Honey everything alright? Your first competition is coming up and we noticed you look more nervous than usual.
+> Mother: Honey everything alright? You seem nervous. Are you scared for your first competition.
 
-> Protagonist: Thanks for checking in, mom. My body feels right and that’s all thanks to you guys for allowing me to do this. However, I still feel a bit nervous about what is to come
+> Protagonist: I'm fine, but thanks for checking in, mom. My body feels right and that’s all thanks to you guys for allowing me to do this. However, I still feel a bit nervous about what is to come
 
 > Mother: [smiling] We never want you to be uncomfortable with yourself at any time. We understand that your athletics are a part of who you are. This is what we have to do to let you live the life that you want to live. Please do what makes you happy, and we will be happy too.
 
@@ -163,19 +163,21 @@ Scene 7: The family is in the car, happily going back home and looking forward t
 ## Storyboard C:
 ### In the perspective of the protagonist.
 
-Scene 1: Protagonist gets misgendered at the check-in which knicks the protagonist not in the best way
+Scene 1: Protagonist gets misgendered at the check-in which hurts the protaganist.
 Reaction: staff is apologetic 
 > Receptionist: Could I get your name and highschool?
 
 > *Protagonist provides identification*
 
-> Receptionist: *surprised* Hm I could’ve sworn that you were a male competitor from your build.
+> Receptionist: *surprised* Hm I can't find your name on the list.
 
 > *Protagonist visibly confused and uncomfortable*
 
-> Protagonist: Excuse me? I found that incredibly rude and unprofessional. Could you please not misgender me?
+> Protagonist: Oh... I am on the other list.
 
-> Receptionist: Oh I never meant to offend you, I just was surprised at how different you looked
+> Protagonist inner monologue: What a great way to start out the day. Not even in the meet yet and I have already been misgendered.
+
+> Receptionist: Oh , there you go... Hannah...
 
 > *Protagonist frustrated walks away*
 
