@@ -7,7 +7,7 @@
 Welcome to Staging Post 2. In this section, we will try to add nuance to cement our team dynamics with a team charter, find new research to add nuance to our perspectives, and create new possible storyboards.
 > ### [[Updated] Team Charter](https://github.com/vickyjung/Staging-Post-1/wiki/Team-Charter)
 > ### [Additional Research](https://github.com/vickyjung/Staging-Post-1/wiki/Additional-Research)
-> ### Storyboards
+> ### [Storyboards](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards)
 > > #### Storyboard A
 > > #### Storyboard B
 > > #### Storyboard C
