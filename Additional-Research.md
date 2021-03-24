@@ -63,7 +63,11 @@ The governor of South Dakota plans to sign a bill that bans transgender women pa
 "This is a very simple bill. It's a bill to protect women's sports," says Republican State Sen. Maggie Sutton, one of the primary sponsors of the legislation. "It's not against transgenders," Sutton says. People who are in support of transgender athletes state that the bill violates Title 7 and Title 9 of the Civil Rights Act as there is sex discrimination.
 
 ## **Connecticut Lawsuit**
-The families of Chelsea Mitchell and two other biologically female high school runners filed a lawsuit arguing that competing with transgender female athletes is unfair due to losses of potential track titles and scholarship opportunities. “Our dream is not to come in second or third place, but to win fair and square,” Mitchell said. “All we’re asking for is a fair chance.” "I clapped because, for me, I'm not a hater," Terry Miller said. "When you take a win, you take the win. And even if you don't respect me, I'll respect you." Mitchell said the race was exciting. "It's definitely big because I've never beaten her before," Mitchell said. “Forcing girls to be spectators in their own sports is completely at odds with Title IX, a federal law designed to create equal opportunities for women in education and athletics,” attorney Christiana Holcomb said. 
+The families of Chelsea Mitchell and two other biologically female high school runners filed a lawsuit arguing that competing with transgender female athletes is unfair due to losses of potential track titles and scholarship opportunities. “Our dream is not to come in second or third place, but to win fair and square,” Mitchell said. “All we’re asking for is a fair chance.” 
+
+Shortly after filing the lawsuit, Mitchell beat Terry Miller, one of the transgender athletes, in a race. Miller was still supportive of Mitchell: "I clapped because, for me, I'm not a hater," Terry Miller said. "When you take a win, you take the win. And even if you don't respect me, I'll respect you." 
+
+Mitchell said the race was exciting: "It's definitely big because I've never beaten her before." “Forcing girls to be spectators in their own sports is completely at odds with Title IX, a federal law designed to create equal opportunities for women in education and athletics,” attorney Christiana Holcomb said. 
 
 ## **Kansas Senate Bill**
 This bill forbids transgender females from participating in women’s sport, but transgender men are still allowed to compete for men’s teams. 
