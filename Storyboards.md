@@ -104,15 +104,15 @@ Scene 6: Athlete and friend discuss.
 ### In the perspective of the protagonist's mother.
 
 Scene 1: Mother is worried about the protagonist's emotional health as the family is getting ready to go to the appointment.
-> Mother: "Hey sweetie, how have you been doing? Your dad and I wanted to check in with you and make sure that you are emotionally and mentally well."
+> Mother: "Hey sweetie, how have you been doing? We just wanted to make sure that you are okay."
 
-> Protagonist: "Thanks mom, everything has been fine. I just am a bit nervous, that’s all."
+> Protagonist: "Thanks mom, everything has been fine. I just am a bit nervous. I never really liked going to the doctor."
 
 > Dad: "We can’t possibly understand this process or how you are truly feeling during all this, but I want you to know that you are my child regardless of what happens, and we as your parents fully support you."
 
 ![](https://github.com/vickyjung/STORYBOARD-B/blob/main/B.1.jpg)
 
-Scene 2: The protagonist is thankful she was able to start the hormone process earlier on so that by the time of the competition, her physical body is ready to compete as a female. The mother shows a smile in response, but is still worried for her beloved child.
+Scene 2: The protagonist is thankful she was able to start the hormone process over a year ago. Thus, by the time that she will compete in high school track, her physical body will be recovered, and she will be ready to compete as a female. The mother shows a smile in response, but is still worried for her beloved child.
 > Mother: Honey everything alright? Your first competition is coming up and we noticed you look more nervous than usual.
 
 > Protagonist: Thanks for checking in, mom. My body feels right and that’s all thanks to you guys for allowing me to do this. However, I still feel a bit nervous about what is to come
