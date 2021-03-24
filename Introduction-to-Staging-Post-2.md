@@ -8,9 +8,9 @@ Welcome to Staging Post 2. In this section, we will try to add nuance to cement 
 > ### [[Updated] Team Charter](https://github.com/vickyjung/Staging-Post-1/wiki/Team-Charter)
 > ### [Additional Research](https://github.com/vickyjung/Staging-Post-1/wiki/Additional-Research)
 > ### [Storyboards](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards)
-> > #### Storyboard A
-> > #### Storyboard B
-> > #### Storyboard C
+> > #### [Storyboard A](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards#storyboard-a)
+> > #### [Storyboard B](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards#storyboard-b)
+> > #### [Storyboard C](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards#storyboard-c)
 > ### [Competitive Audit](https://github.com/vickyjung/Staging-Post-1/wiki/Competitive-Audit) 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Transgender_Pride_flag.svg/520px-Transgender_Pride_flag.svg.png)
 
