@@ -1,5 +1,5 @@
 ## Storyboard A:
-### In the perspective of protagonist.
+### In the perspective of Hannah, a newly out transgender girl.
 
 Scene 1: Hannah finishes practice, gathers up her stuff, and walks up to her friends. 
 > Hannah: "Hey guys good practice today."
@@ -101,9 +101,9 @@ Scene 6: Athlete and friend discuss.
 
 ***
 ## Storyboard B:
-### In the perspective of the protagonist's mother.
+### In the perspective of Hannah's mother.
 
-Scene 1: Mother is worried about the protagonist's emotional health as the family is getting ready to go to the appointment.
+Scene 1: Mother is worried about Hannah's emotional health as the family is getting ready to go to the appointment.
 > Mother: "Hey sweetie, how have you been doing? We just wanted to make sure that you are okay."
 
 > Hannah: "Thanks mom, everything has been fine. I just am a bit nervous. I never really liked going to the doctor."
@@ -112,7 +112,7 @@ Scene 1: Mother is worried about the protagonist's emotional health as the famil
 
 ![](https://github.com/vickyjung/STORYBOARD-B/blob/main/B.1.jpg)
 
-Scene 2: The protagonist is thankful she was able to start the hormone process over a year ago. Thus, by the time that she will compete in high school track, her physical body will be recovered, and she will be ready to compete as a female. The mother shows a smile in response, but is still worried for her beloved child.
+Scene 2: Hannah is thankful she was able to start the hormone process over a year ago. Thus, by the time that she will compete in high school track, her physical body will be recovered, and she will be ready to compete as a female. The mother shows a smile in response, but is still worried for her beloved child.
 > Mother: Honey everything alright? You seem nervous. Are you scared for your first competition.
 
 > Hannah: I'm fine, but thanks for checking in, mom. My body feels right and that’s all thanks to you guys for allowing me to do this. However, I still feel a bit nervous about what is to come
@@ -125,7 +125,7 @@ Scene 3: At the doctor’s appointment, the mother is reminiscing on what she ex
 
 ![](https://github.com/vickyjung/STORYBOARD-B/blob/main/B.3.png)
 
-Scene 4: The doctor tells the mother that the protagonist has been on hormone therapy for more than a year and the protagonist should be still monitored.
+Scene 4: The doctor tells the mother that Hannah has been on hormone therapy for more than a year and Hannah should be still monitored.
 > Doctor: Welcome back to your yearly checkup, how has hormone therapy for the past year been for you?
 
 > Hannah: It has been going well, but since it has been a year do I have to continue being monitored?
@@ -140,7 +140,7 @@ Scene 4: The doctor tells the mother that the protagonist has been on hormone th
 
 ![](https://github.com/vickyjung/STORYBOARD-B/blob/main/B.4.jpeg)
 
-Scene 5: The protagonist is happy that she’s well enough to go through both hormonal therapy and an intensive sport.
+Scene 5: Hannah  is happy that she’s well enough to go through both hormonal therapy and an intensive sport.
 > Mother: Well honey, I’m glad we could make this work.
 
 > Hannah: Mom, track is part of who I am and is part of my identity, I would do anything to keep training!
@@ -149,22 +149,22 @@ Scene 5: The protagonist is happy that she’s well enough to go through both ho
 
 ![](https://github.com/vickyjung/STORYBOARD-B/blob/main/B.5.jpg)
 
-Scene 6: [inner dialogue] The mother doesn’t understand how others could be so mean to the protagonist. The mother knows she's trying her best and believes that she should be accepted.
+Scene 6: [inner dialogue] The mother doesn’t understand how others could be so mean to Hannah. The mother knows she's trying her best and believes that she should be accepted.
 
 > Mother: I just don’t understand why other people have a problem with it, especially other parents. I would expect them to understand the courage it takes to make her decision. If that was their own child would they be as negative towards them? And if they supported their child, how would they feel about the outside negativity? I just don’t understand.
 
 ![](https://github.com/vickyjung/STORYBOARD-B/blob/main/B.6.jpg)
 
-Scene 7: The family is in the car, happily going back home and looking forward to the protagonist's future successes both in the therapy and in the track competition.
+Scene 7: The family is in the car, happily going back home and looking forward to Hannah's future successes both in the therapy and in the track competition.
 
 ![](https://github.com/vickyjung/STORYBOARD-B/blob/main/B.7.jpg)
 
 ***
 ## Storyboard C:
-### In the perspective of the protagonist.
+### In the perspective of Hannah during a track meet.
 The first two storyboards were linear. This one is not. This storyboard allows the audience to choose which parts of the track meet they interact with. The first two scenes are linear, meaning the audience has to go through these two scenes. However, scenes 3-6 are nonlinear. The audience chooses one of these storylines to interact with based on where they walk to in the virtual track meet. This increases the replayability of the experience. No matter what storyline the audience chooses, they end up at scene 7 and finish the story at scene 8. This experience is supposed to be more of an exploration, not a choose your own adventure.
 
-Scene 1: Protagonist gets misgendered at the check-in which hurts the protaganist.
+Scene 1: Hannah gets misgendered at the check-in which hurts the protaganist.
 Reaction: staff is apologetic 
 > Receptionist: Could I get your name and highschool?
 
@@ -185,7 +185,7 @@ Reaction: staff is apologetic
 ![](https://lh5.googleusercontent.com/sRssNjNTgj3Q4Fc7cPpYqb7qVdrOkvbJ7M09IvF63UDnewwxKKf-IuUJFDbZU1DaWM8fs0529wthqA87O_eYHZveOq15aK6XW-qTrhLNzgDaMczqLX-QqvN6Rb83iQEDICPLemI)
 
 Scene 2: After, she meets a friend and is happier again.
-> Friend: Hey [protagonist], How’s it going?
+> Friend: Hey Hannah, How’s it going?
 
 > Hannah : Not good. I was hyping myself up before this meet but my mood has plummeted because I was misgendered by the staff just now.
 
@@ -199,7 +199,7 @@ Scene 2: After, she meets a friend and is happier again.
 
 ![](https://lh5.googleusercontent.com/yvDwpM2FUtmp0jytP2iFlv9FEL2viB30aH1rmp7OOk6mKS7v_sNcSteNj5oTqGWw6Q6KyK9Ld_aannkRArvdwW7oDA5EkHnmfWBIV3IEm876lznEb1ZUlfN8CWsVRb-G-avrSLY)
 
-Scene 3: While waiting for her turn, the protagonist is on her phone.
+Scene 3: While waiting for her turn, Hannah is on her phone.
 > *Hannah is scrolling through phone, clearly nervous before her event*
 
 > *Sees comment referring to her competing as a transgender*
@@ -243,15 +243,15 @@ Scene 5: Hannah walks over to a different part of the track to warm up. She sees
 
 > Athlete2: It’s whatever, let’s just try our best
 
-> *Athlete1 approaches protagonist*
+> *Athlete1 approaches Hannah*
 
 > Athlete1: Hey Good Luck out there, dude. 
 
-> *protagonist smiles politely, but looks visually uncomfortable*
+> *Hannah smiles politely, but looks visually uncomfortable*
 
 
 > Hannah's inner monologue: I know people don’t want me here, athlete or audience. But that doesn’t matter. I just need to focus on myself and this race. This race isn’t about beating the people around me; its about conquering my fears and embracing my identity and who I am.
-*After getting slightly off track, the Protagonist is reinvigorated and calms down, getting back to prepping for the race*
+*After getting slightly off track, Hannah is reinvigorated and calms down, getting back to prepping for the race*
 
 ![](https://lh5.googleusercontent.com/6Rk6OpZHydgMxFNiTVGlkA70IcxSrcRYGqFDl-TfKa7eLSW6iUIL8odG6bd_M3nhEPP2r1k0H5DpzZGNwK0Ax5xGYYSlsLZSYSIP1LTWpxCo17KKY9Ndhz_CvFRB7Iu6Y0kO53I)
 
