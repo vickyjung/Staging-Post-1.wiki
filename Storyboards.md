@@ -1,7 +1,7 @@
 ## Storyboard A:
 ### In the perspective of protagonist.
 
-Scene 1: Athlete finishes practice, gathers up her stuff, and walks up to her friends. 
+Scene 1: Hannah finishes practice, gathers up her stuff, and walks up to her friends. 
 > Hannah: "Hey guys good practice today."
 
 > Friend: "Yeah good work! You seem stressed, what’s up?"
@@ -195,16 +195,16 @@ Scene 2: After, she meets a friend and is happier again.
 
 > Friend: Well not everyone is going to understand what you have gone through. I can't understand what that is like, but just know you got people like me and your parents who will scream louder than any hater coming your way!
 
-> *Friend and protagonist smile at each other while walking away*
+> *Friend and Hannah smile at each other while walking away*
 
 ![](https://lh5.googleusercontent.com/yvDwpM2FUtmp0jytP2iFlv9FEL2viB30aH1rmp7OOk6mKS7v_sNcSteNj5oTqGWw6Q6KyK9Ld_aannkRArvdwW7oDA5EkHnmfWBIV3IEm876lznEb1ZUlfN8CWsVRb-G-avrSLY)
 
 Scene 3: While waiting for her turn, the protagonist is on her phone.
-> *Protagonist is scrolling through phone, clearly nervous before her event*
+> *Hannah is scrolling through phone, clearly nervous before her event*
 
 > *Sees comment referring to her competing as a transgender*
 
-> Hannah'sinner monologue: I really didn’t need this now. As much as this happens, it always hurts the same.
+> Hannah's inner monologue: I really didn’t need this now. As much as this happens, it always hurts the same.
 
 > PA announcer: “The women’s 100m will begin in 30 minutes”
 
@@ -218,26 +218,26 @@ Scene 3.1: Inner dialogue: going over negative comments
 ![](https://lh3.googleusercontent.com/a0Mq03vYhdTHPLOVQrW51kimZ6XXbtsYFGDTzIL2V80RwYyJwuy4sDADsXZZ1wC4xNNVVU9IUGr1jki7fCCnkwFh9hTXFBUchWQMp7M)
 
 Scene 3.2: Inner dialogue: going over positive comments
-> Random user: “Good luck in your races [protagonist], I know how much today means to you!”
+> Random user: “Good luck in your races Hannah, I know how much today means to you!”
 
 > Random user: “I can’t wait for Hannah to prove everyone wrong. She takes all this hate, but it doesn’t stop her. ”
 
 ![](https://lh3.googleusercontent.com/EBLz1TRv1TI1L_F2Pv8mHUIt6qiZEDOrzAqed1ot8_5V50P-dEEC9h4CXbiuE1muu3QkTg0kofBqLR1haVEu1HAJxAuuZwkWSley14IMQmHs7Fwl6TInHuLBCFMcsdLdiOt1GCM)
 
-Scene 4: Protagonist travels from the stands to the track, getting in line, prepping for her upcoming race. She’s happy and is trying to block out the stares.
-> Protagonist inner monologue: Alright, everything is the same. Only thing that has changed are my circumstances. Training, my work ethic, everything is still the same. I’ll try my best and I am excited to be back on the field!
+Scene 4: Hannah travels from the stands to the track, getting in line, prepping for her upcoming race. She’s happy and is trying to block out the stares.
+> Hannah's inner monologue: Alright, everything is the same. Only thing that has changed are my circumstances. Training, my work ethic, everything is still the same. I’ll try my best and I am excited to be back on the field!
 
-> *protagonist hears whispers from the stands and notices lots of stares*
+> *Hannah hears whispers from the stands and notices lots of stares*
 
-> Protagonist inner monologue: Calm down. They do not exist. All that matters is I put in all I can and do my best to be my best.
+> Hannah inner monologue: Calm down. They do not exist. All that matters is I put in all I can and do my best to be my best.
 
 > Friend: “GO Hannah! We are all in for you!”
 
-> *protagonist smiles, getting ready for the race*
+> *Hannah smiles, getting ready for the race*
 
 ![](https://lh6.googleusercontent.com/an3rHlTWQAJPa3oBZcDxTLSkkQ4m4XzHQNqrXlJEcYy_VhWOL-yhyZgnqvCayQ3dd7McMaksS6n-7CQ2Ev3F7p7ybrIQmiAKH9a-P3Vn6UlVYIHRsteLoIQ19nJiSwelsxNA6FQ)
 
-Scene 5: Protagonist walks over to a different part of the track to warm up. She sees a group of athletes and hears them gossip about her.
+Scene 5: Hannah walks over to a different part of the track to warm up. She sees a group of athletes and hears them gossip about her.
 
 > Athlete1: I can’t believe I’m racing a dude like how is that even fair.
 
@@ -250,7 +250,7 @@ Scene 5: Protagonist walks over to a different part of the track to warm up. She
 > *protagonist smiles politely, but looks visually uncomfortable*
 
 
-> Protagonist inner monologue: I know people don’t want me here, athlete or audience. But that doesn’t matter. I just need to focus on myself and this race. This race isn’t about beating the people around me; its about conquering my fears and embracing my identity and who I am.
+> Hannah's inner monologue: I know people don’t want me here, athlete or audience. But that doesn’t matter. I just need to focus on myself and this race. This race isn’t about beating the people around me; its about conquering my fears and embracing my identity and who I am.
 *After getting slightly off track, the Protagonist is reinvigorated and calms down, getting back to prepping for the race*
 
 ![](https://lh5.googleusercontent.com/6Rk6OpZHydgMxFNiTVGlkA70IcxSrcRYGqFDl-TfKa7eLSW6iUIL8odG6bd_M3nhEPP2r1k0H5DpzZGNwK0Ax5xGYYSlsLZSYSIP1LTWpxCo17KKY9Ndhz_CvFRB7Iu6Y0kO53I)
@@ -269,11 +269,11 @@ Scene 7: Hannah walks up to the start of the race. She finally finds her support
 
 > Group of friends: We know you can do it, don’t listen to what everyone else is saying. Just go out there and run this race for you.
 
-> Protagonist: (yelling back) Thanks guys, I wouldn’t be able to do this without you!
+> Hannah : (yelling back) Thanks guys, I wouldn’t be able to do this without you!
 
 ![](https://lh5.googleusercontent.com/yvHnQmTlTviy_FkSkmkyQury_ysUQUed9_JkBYdh6Swa1dJRUV6BAo3h5yO8pV9Nab2rjoFroTNjtt2mMJCezmy-mdm9wpU5fKjwU2ueaCrWTzouZQGaIzmBpczIXnBx7Cc-rPM)
 
-Scene 8: Gun goes off: The protagonist’s contrasting thoughts from the divided audience goes blank as the race starts.
-> Protagonist inner monologue as just before the gun is going off: There is no winning for me. I don’t know what to do. If I “win” the race, I am called a man, a danger to the other women. People don’t think I actually won. So I have to lose. But what is the point of racing if I have to lose? Is this even worth it for me anymore. I just can’t win.
+Scene 8: Gun goes off: We hear Hannah's conflicting thoughts as the race starts.
+> Hannah's inner monologue as just before the gun is going off: There is no winning for me. I don’t know what to do. If I “win” the race, I am called a man, a danger to the other women. People don’t think I actually won. So I have to lose. But what is the point of racing if I have to lose? Is this even worth it for me anymore. I just can’t win.
 
 ![](https://lh5.googleusercontent.com/W_HUDMYhYsaMWxEQNdYH_kroNA-GvOtkwlO4etbXwUHoG3N9Myq8-KuiaTHcCcoxEpu94YR4-oCjRcZIdW5v5nylQlUI0_2eZ9luTvJa8JtaAWPwZ_-UsQlolzQlgblwtqiQ6zY)
