@@ -45,7 +45,7 @@
 > #### Plot Tree
 > #### Diagram
 > #### Presentation
-### [Prototype]
+### [Prototype](https://github.com/vickyjung/Staging-Post-1/wiki/Prototype)
 ### [Trailer]
 ### [Feedback]
 ### [Competitive Audit]
