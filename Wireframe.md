@@ -8,7 +8,7 @@ This diagram is the main focus of the wireframe, displaying the virtual experien
 
 ![](https://github.com/vickyjung/storyboard-c/blob/main/wireframe%20JPEG.jpg)
 
-# Presentation
+# Sound Design, Mechanics, and UX
 This presentation was designed to showcase the sound design behind our project. It also shows the path the viewer/player will take/experience.
 
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-002.jpg)
