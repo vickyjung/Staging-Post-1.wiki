@@ -46,6 +46,6 @@
 > #### Diagram
 > #### Presentation
 ### [Prototype](https://github.com/vickyjung/Staging-Post-1/wiki/Prototype)
-### [Trailer]
+### [Trailer](https://github.com/vickyjung/Staging-Post-1/wiki/Trailer)
 ### [Feedback]
 ### [Competitive Audit]
