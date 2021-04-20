@@ -1,6 +1,9 @@
 # Plot Tree
 
 # Diagram
+This diagram is the main focus of the wireframe, displaying the virtual experience from a birds eye view and specifying the interaction points  and other parts of the storyboard that creates the experience.
+
+![](https://github.com/vickyjung/storyboard-c/blob/main/wireframe%20JPEG.jpg)
 
 # Presentation
 This presentation was designed to showcase the sound design behind our project. It also shows the path the viewer/player will take/experience.
