@@ -47,5 +47,5 @@
 > #### Presentation
 ### [Prototype](https://github.com/vickyjung/Staging-Post-1/wiki/Prototype)
 ### [Trailer](https://github.com/vickyjung/Staging-Post-1/wiki/Trailer)
-### [Feedback]
+### [Feedback Incorporation](https://github.com/vickyjung/Staging-Post-1/wiki/Feedback-Incorporation-II)
 ### [Competitive Audit]
