@@ -5,13 +5,15 @@
 
 ## Sex based participation in high school sports.
 Welcome to Staging Post 3. In this section, we will try to fine tune our user experience. We want to know how the experience is going to feel, look and sound.
-> ### [[Updated] Team Charter](https://github.com/vickyjung/Staging-Post-1/wiki/Team-Charter)
-> ### [Additional Research](https://github.com/vickyjung/Staging-Post-1/wiki/Additional-Research)
-> ### [Storyboards](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards)
-> > #### [Storyboard A](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards#storyboard-a)
-> > #### [Storyboard B](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards#storyboard-b)
-> > #### [Storyboard C](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards#storyboard-c)
-> ### [Competitive Audit](https://github.com/vickyjung/Staging-Post-1/wiki/Competitive-Audit) 
+> ### [Team Charter](https://github.com/vickyjung/Staging-Post-1/wiki/Team-Charter-for-Staging-Post-3)
+> ### [Wireframe](https://github.com/vickyjung/Staging-Post-1/wiki/Wireframe)
+> > #### Plot Tree
+> > #### Diagram
+> > #### Sound Design and UX
+> ### [Prototype](https://github.com/vickyjung/Staging-Post-1/wiki/Prototype)
+> ### [Trailer](https://github.com/vickyjung/Staging-Post-1/wiki/Trailer)
+> ### [Feedback Incorporation](https://github.com/vickyjung/Staging-Post-1/wiki/Feedback-Incorporation-II)
+> ### [Competitive Audit](https://github.com/vickyjung/Staging-Post-1/wiki/Competitive-Audit-II)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Transgender_Pride_flag.svg/520px-Transgender_Pride_flag.svg.png)
 
 The transgender pride flag is pictured above. It is a point of pride for the transgender community.
