@@ -1,4 +1,7 @@
 # Plot Tree
+This plot tree gives the general run-down of the storyboard (originally known as [Storyboard C](https://github.com/vickyjung/Staging-Post-1/wiki/Storyboards#storyboard-c) from Staging Post 2). The exclusion of direct linearity allows for the virtual experience user to make choices and be more interactive with the experience. 
+
+![](https://github.com/vickyjung/storyboard-c/blob/main/plot%20tree%20JPEG.jpg)
 
 # Diagram
 This diagram is the main focus of the wireframe, displaying the virtual experience from a birds eye view and specifying the interaction points  and other parts of the storyboard that creates the experience.
