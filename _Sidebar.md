@@ -41,7 +41,7 @@
 
 ***
 # [Staging Post 3](https://github.com/vickyjung/Staging-Post-1/wiki/Staging-Post-3)
-### [Team Charter]
+### [Team Charter](https://github.com/vickyjung/Staging-Post-1/wiki/Team-Charter-for-Staging-Post-3)
 ### [Wireframe](https://github.com/vickyjung/Staging-Post-1/wiki/Wireframe)
 > #### Plot Tree
 > #### Diagram
