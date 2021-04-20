@@ -44,7 +44,7 @@
 ### [Wireframe](https://github.com/vickyjung/Staging-Post-1/wiki/Wireframe)
 > #### Plot Tree
 > #### Diagram
-> #### Presentation
+> #### Sound Design and UX
 ### [Prototype](https://github.com/vickyjung/Staging-Post-1/wiki/Prototype)
 ### [Trailer](https://github.com/vickyjung/Staging-Post-1/wiki/Trailer)
 ### [Feedback Incorporation](https://github.com/vickyjung/Staging-Post-1/wiki/Feedback-Incorporation-II)
