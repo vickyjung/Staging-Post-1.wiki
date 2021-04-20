@@ -5,7 +5,6 @@
 # Presentation
 This presentation was designed to showcase the sound design behind our project. It also shows the path the viewer/player will take/experience.
 
-![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-001.jpg)
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-002.jpg)
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-003.jpg)
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-004.jpg)
