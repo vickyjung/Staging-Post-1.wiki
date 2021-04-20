@@ -8,7 +8,6 @@ This presentation was designed to showcase the sound design behind our project. 
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-002.jpg)
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-003.jpg)
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-004.jpg)
-![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-005.jpg)
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-006.jpg)
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-007.jpg)
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-008.jpg)
