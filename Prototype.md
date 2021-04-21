@@ -1,8 +1,13 @@
 **Playlist of all the prototype scenes in order**
 
-https://youtube.com/playlist?list=PLWvHsVGW-KcLJnnDaaePe8vx2E_3PvqAo
+* This is a YouTube playlist if you would like to just look at out prototype images: https://youtube.com/playlist?list=PLWvHsVGW-KcLJnnDaaePe8vx2E_3PvqAo
+
+* If you would like to look at our images more closely, you can download the images from this Google drive folder and view them in true virtual reality: https://drive.google.com/file/d/1ifgmgchT5w7qgbSkOIqpmMRfGBtsvomg/view?usp=sharing
+
+* If you would like to see some of the prototypes come together from the ground up, here are some time lapse videos. You can watch the scenes come together right in front of your eyes. You can also download these to view in VR: https://drive.google.com/drive/folders/1QIFIjMSbM6xY12IJa69LXcpnkvBpluuh?usp=sharing
 
 **Individual videos**
+If you would just like to look at our scenes individually on YouTube, you can find the links to the individual scenes below.
 
 Scene 1: 
 Hannah, the main protagonist, is misgendered at the check-in.
