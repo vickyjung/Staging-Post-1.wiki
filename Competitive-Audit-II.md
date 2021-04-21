@@ -1,3 +1,4 @@
+_This is the same pros and cons list that we made for Staging Post 2. However, underneath the pros and cons list, we included more detail about how Storyboard C fits feedback from Staging Post 2._
 ![](https://user-images.githubusercontent.com/79384298/111930050-62a67f80-8a8e-11eb-8acc-cc8f43a18568.png)
 ![](https://user-images.githubusercontent.com/79384298/111930047-620de900-8a8e-11eb-961b-d7fa0c0bad9a.png)
 ![](https://user-images.githubusercontent.com/79384298/111930048-62a67f80-8a8e-11eb-8de7-e69021e4cbf2.png)
