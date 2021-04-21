@@ -1,7 +1,8 @@
-Playlist of all the prototype scenes in order:
+**Playlist of all the prototype scenes in order**
+
 https://youtube.com/playlist?list=PLWvHsVGW-KcLJnnDaaePe8vx2E_3PvqAo
 
-Individual videos
+**Individual videos**
 
 Scene 1: 
 Hannah, the main protagonist, is misgendered at the check-in.
