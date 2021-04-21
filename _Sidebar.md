@@ -42,6 +42,7 @@
 ***
 # [Staging Post 3](https://github.com/vickyjung/Staging-Post-1/wiki/Staging-Post-3)
 ### [Team Charter](https://github.com/vickyjung/Staging-Post-1/wiki/Team-Charter-for-Staging-Post-3)
+### [Competitive Audit](https://github.com/vickyjung/Staging-Post-1/wiki/Competitive-Audit-II)
 ### [Wireframe](https://github.com/vickyjung/Staging-Post-1/wiki/Wireframe)
 > #### Plot Tree
 > #### Diagram
@@ -49,4 +50,3 @@
 ### [Prototype](https://github.com/vickyjung/Staging-Post-1/wiki/Prototype)
 ### [Trailer](https://github.com/vickyjung/Staging-Post-1/wiki/Trailer)
 ### [Feedback Incorporation](https://github.com/vickyjung/Staging-Post-1/wiki/Feedback-Incorporation-II)
-### [Competitive Audit](https://github.com/vickyjung/Staging-Post-1/wiki/Competitive-Audit-II)
