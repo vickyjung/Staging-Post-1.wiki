@@ -9,7 +9,7 @@ This diagram is the main focus of the wireframe, displaying the virtual experien
 ![](https://github.com/vickyjung/storyboard-c/blob/main/wireframe%20JPEG.jpg)
 
 # Sound Design, Mechanics, and UX
-This presentation was designed to showcase the sound design behind our project. It does not show every step or piece of dialogue that the viewer will take, but it does explain the mechanics for each scene.
+This presentation was designed to showcase the sound design behind our project. It does not show every step or piece of dialogue that the viewer will take, but it does explain the mechanics for each scene. The green boxes represent sounds; they are our way of communicating where sounds are coming from in a visual medium before we make our prototype. The more concentrated or darker the green is, the louder the sound will be. The sound effect's placement on the screen represents where the sound will be coming from in the viewers visual field, assuming they are looking at their next objective.
 
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-002.jpg)
 ![](https://github.com/ryzhang2/wireframe-draft/blob/main/JoJo%20s%20Wireframe%20Draft-page-003.jpg)
